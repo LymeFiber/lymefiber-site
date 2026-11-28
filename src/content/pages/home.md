@@ -2,6 +2,7 @@
 title: Fiber Internet for Lyme, Orford & Hanover
 description: A community-focused network with symmetrical speeds from 100 Mbps to 1 Gbps, no data caps, built by your neighbors.
 permalink: /
+labels_csv: ''
 ---
 
 ## What is LymeFiber?
@@ -15,7 +16,7 @@ For more information, see our [Frequently Asked Questions](/support/faq/).
 ## Our goals
 
 - **Universal Coverage.** We aim to provide high-speed, fiber-optic-based Internet service to every reachable business and residence in our service area.
-- **Net Neutrality.** LymeFiber will not throttle or otherwise interfere with your data.
+- **Net Neutrality.** LymeFiber does not throttle or otherwise interfere with your data.
 - **A Future-Proof Design.** Fiber-optic cable provides almost unlimited capacity for whatever new applications come along.
-- **Competitive Pricing.** The cost of our service will be competitive with similar service elsewhere in the region.
+- **Competitive Pricing.** The cost of our service is competitive with similar service elsewhere in the region.
 - **Community Focus.** Bringing a needed service to our community is our primary goal.
