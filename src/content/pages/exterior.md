@@ -1,7 +1,8 @@
 ---
 title: Exterior Connection
-description: "How your home or business connects to the LymeFiber network: standard aerial drops, long and underground drops, conduit specifications and payment plans."
+description: 'How your home or business connects to the LymeFiber network: standard aerial drops, long and underground drops, conduit specifications and payment plans.'
 permalink: /connect/exterior/
+labels_csv: ''
 ---
 
 LymeFiber’s connection to you has three main components: 
@@ -75,7 +76,7 @@ be used to install a pull string.
 If those utilities are underground, the drop fiber
 must be installed in conduit
 from the utility pole to the building.
-- The National Safety Electrical Code provides that existing utilities set the precedent for installations of additional utilities, and LymeFiber’s policy is to follow that practice. We will not install fiber aerially if we are the only utility doing so.
+- The National Safety Electrical Code provides that existing utilities set the precedent for installations of additional utilities, and LymeFiber’s policy is to follow that practice. We do not install fiber aerially if we are the only utility doing so.
 Without other utilities "above", the drop fiber is not strong enough to survive brances falling on it.
 Experience shows that when we have not followed the
 policy, damage from storms and other issues resulted
@@ -99,8 +100,8 @@ in frequent repair and replacement, and that those customers eventually installe
 - Conduit over 400 feet require intermediate pull boxes or pedestals. Please call our office to discuss your specific circumstance before construction commences so we can ensure proper design and installation.
 - Conduit must come up at least 1.5 to 2 feet above grade at both the house and pole and be secured both to the pole and to the house or backboard. Also, conduit on the pole side must come up in the same quadrant (same side of the pole) as existing services. Conduit on the house side **_MUST_** come up on the outside of the house.
 -   Conduit should be trenched 18-24 inches deep.
--   Customers _**MUST**_ install a tracer wire (14-16 gauge coated on top of the conduit for Dig Safe and future location, as LymeFiber does **NOT** use “toneable” cable.
+-   Customers **_MUST_** install a tracer wire (14-16 gauge coated on top of the conduit for Dig Safe and future location, as LymeFiber does **NOT** use “toneable” cable.
 -   Pull strings should have a 210-250lb tensile-strength.
 -   The pull string should extend at least 2 feet beyond the ends of the conduit and be tied around the outside of the conduit with an unglued cap over the ends of the conduit to prevent water from entering.
 After fiber is installed, we use a specialized putty to plug the conduit.
--   No weather heads please. There is too high a risk for fiber to break and interrupt service. 
+-   No weather heads please. There is too high a risk for fiber to break and interrupt service.
