@@ -5,7 +5,10 @@ import { renderRedirects, resolve } from '../scripts/lib/redirects.mjs';
 import { getSettings } from '../src/lib/data';
 
 const rules = parse(readFileSync('src/data/redirects.yaml', 'utf8')).redirects;
-const txt = renderRedirects(rules, getSettings());
+const settings = getSettings();
+const txt = renderRedirects(rules, settings);
+// Read from settings so editing the sign-up URL in the CMS doesn't break tests.
+const signupUrl = settings.signup_url;
 const oldUrls = readFileSync('migration/snapshot/old-urls.txt', 'utf8').split('\n').filter(Boolean);
 
 describe('resolve', () => {
@@ -14,7 +17,7 @@ describe('resolve', () => {
     ['/faq', '/support/faq/'],
     ['/2020/11/25/lymefiber-update-november-2020/', '/'],
     ['/wp-content/uploads/2021/08/Phone-LOA.pdf', '/documents/'],
-    ['/signupforlymefiberservices/', 'https://order.lymefiber.net'],
+    ['/signupforlymefiberservices/', signupUrl],
     ['/lymefiber-dmca-policy/', '/documents/'],
     ['/wp-content/uploads/2021/08/Lymefiber-DCMA-Policy-232x300.jpg', '/documents/'],
   ])('%s → %s', (from, to) => {
@@ -33,7 +36,7 @@ describe('resolve', () => {
 
 describe('renderRedirects', () => {
   test('lines are "from to 301" with tokens filled in', () => {
-    expect(txt).toContain('/signupforlymefiberservices/ https://order.lymefiber.net 301');
+    expect(txt).toContain(`/signupforlymefiberservices/ ${signupUrl} 301`);
     expect(txt).not.toContain('{{');
   });
   test('exact rules come before wildcard rules', () => {
