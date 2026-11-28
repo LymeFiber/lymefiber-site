@@ -2,6 +2,7 @@
 title: Expanding to Orford & Hanover
 description: LymeFiber fiber internet is now available in parts of Orford and is coming to Hanover. Check the roads we serve and sign up.
 permalink: /about/expansion/
+labels_csv: ''
 ---
 
 LymeFiber was created to bring reliable high-speed internet to communities that have been underserved for years. Our network supports working from home, online learning, telehealth and modern home technology, and we take pride in serving our neighbors with responsive, local support.
@@ -32,4 +33,17 @@ Fiber internet is now available in select areas of Orford, north from the Lyme/O
 
 ## Hanover
 
-> **Placeholder, owner to review:** LymeFiber is expanding into Hanover. Describe here which neighborhoods or roads will be served first, the expected timeline, and how Hanover residents can sign up or register interest. Until then, Hanover residents can [check their address]({{signup_url}}) or email [{{support_email}}](mailto:{{support_email}}).
+LymeFiber has facilities in Hanover which cover portions of these roads: 
+
+- River Road north of Purling Brooks Drive to the Lyme town line
+- Rennie Road from Goose Pond to Hanover Center Road
+- Fern Lane (off Rennie Road)
+- Hanover Center Road from Goodfellow to Lyme town line
+- Dairy Lane, Thompson Road, Ferson Road off Hanover Center Road
+- Three Mile Road
+- Old Dana Road from Three Mile Road to Ruddsboro Road
+- Ruddsboro Road from Chandler to Lebanon town line
+- Saddle Run Road, off Stevens Road
+- Trescott Road from Grasse Road to Partridge Lane
+
+Hanover residents can [check their address]({{signup_url}}) or email [{{support_email}}](mailto:{{support_email}}).
