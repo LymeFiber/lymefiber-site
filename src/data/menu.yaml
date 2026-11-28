@@ -1,31 +1,74 @@
 items:
   - label: Plans & Pricing
     children:
-      - { label: Service Plans & Pricing, href: /plans/ }
-      - { label: Broadband Fact Labels, href: /plans/broadband-labels/ }
+      - label: Service Plans & Pricing
+        href: /plans/
+        external: false
+      - label: Broadband Fact Labels
+        href: /plans/broadband-labels/
+        external: false
   - label: Get Connected
     children:
-      - { label: Sign Up, href: "{{signup_url}}", external: true }
-      - { label: Installation & Scheduling, href: /connect/installation/ }
-      - { label: Exterior Connection, href: /connect/exterior/ }
-      - { label: Contractor List & Specs, href: /documents/LymeFiber-Contractor-List-and-UG-Specs.pdf }
+      - label: Sign Up
+        href: '{{signup_url}}'
+        external: true
+      - label: Installation & Scheduling
+        href: /connect/installation/
+        external: false
+      - label: Exterior Connection
+        href: /connect/exterior/
+        external: false
+      - label: Contractor List & Specs
+        href: /documents/LymeFiber-Contractor-List-and-UG-Specs.pdf
+        external: false
+      - label: Your billing info
+        href: /about/billing/
+        external: false
   - label: Phone Service
     children:
-      - { label: VoIP Phone Service, href: /phone/ }
-      - { label: Telephone User Guide, href: /documents/LymeFiber-Telephone-Service-User-Guide.pdf }
-      - { label: Power Outages & Phone Service, href: /documents/LymeFiber-Power-Outages-and-Phone-Service.pdf }
-      - { label: E911 Disclaimer, href: /documents/LymeFiber-E911-Legal-Disclaimer.pdf }
-      - { label: Phone Letter of Agency, href: /documents/LymeFiber-Phone-Letter-of-Agency-(LOA).pdf }
+      - label: VoIP Phone Service
+        href: /phone/
+        external: false
+      - label: Telephone User Guide
+        href: /documents/LymeFiber-Telephone-Service-User-Guide.pdf
+        external: false
+      - label: Power Outages & Phone Service
+        href: /documents/LymeFiber-Power-Outages-and-Phone-Service.pdf
+        external: false
+      - label: E911 Disclaimer
+        href: /documents/LymeFiber-E911-Legal-Disclaimer.pdf
+        external: false
+      - label: Phone Letter of Agency
+        href: /documents/LymeFiber-Phone-Letter-of-Agency-(LOA).pdf
+        external: false
   - label: Support
     children:
-      - { label: Support Home, href: /support/ }
-      - { label: FAQ, href: /support/faq/ }
-      - { label: Contact Us, href: /support/contact/ }
-      - { label: Billing Portal, href: "{{billing_portal_url}}", external: true }
-      - { label: Phone Portal, href: "{{phone_portal_url}}", external: true }
+      - label: Support Home
+        href: /support/
+        external: false
+      - label: FAQ
+        href: /support/faq/
+        external: false
+      - label: Contact Us
+        href: /support/contact/
+        external: false
+      - label: Billing Portal
+        href: '{{billing_portal_url}}'
+        external: true
+      - label: Phone Portal
+        href: '{{phone_portal_url}}'
+        external: true
   - label: About
     children:
-      - { label: About LymeFiber, href: /about/ }
-      - { label: 2026 Transition, href: /about/transition/ }
-      - { label: Expanding to Orford & Hanover, href: /about/expansion/ }
-      - { label: Policies & Documents, href: /documents/ }
+      - label: About LymeFiber
+        href: /about/
+        external: false
+      - label: 2026 Transition
+        href: /about/transition/
+        external: false
+      - label: Expanding to Orford & Hanover
+        href: /about/expansion/
+        external: false
+      - label: Policies & Documents
+        href: /documents/
+        external: false
