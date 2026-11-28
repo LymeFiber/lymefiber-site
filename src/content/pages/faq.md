@@ -1,9 +1,9 @@
 ---
 title: Frequently Asked Questions
-description: "Answers to common questions about LymeFiber: our goals, why fiber, our timeline, and who we are."
+description: 'Answers to common questions about LymeFiber: our goals, why fiber, our timeline, and who we are.'
 permalink: /support/faq/
+labels_csv: ''
 ---
-
 
 ## Our Goals
 
@@ -17,9 +17,9 @@ Our goals are:
 
 -   **Universal Coverage.** We aim to provide high-speed, fiber-optic-based Internet service to every reachable business and residence in Lyme and
    portions of neighboring towns, Hanover and Orford.
--   **Net Neutrality.** LymeFiber will not throttle or otherwise interfere with your data.
+-   **Net Neutrality.** LymeFiber does not throttle or otherwise interfere with your data.
 -   **A Future-Proof Design.** Fiber-optic cable provides almost unlimited capacity for whatever new applications come along.
--   **Competitive Pricing.** The cost of our service will be competitive with similar service elsewhere in the region.
+-   **Competitive Pricing.** The cost of our service is competitive with similar service elsewhere in the region.
 -   **Community Focus.** Bringing a needed service to Lyme – our community – is our primary goal.
 
 ## Who We Are
