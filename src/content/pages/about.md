@@ -12,10 +12,10 @@ The network is owned and governed by the local residents who built it, and who c
 
 ## Our goals
 
-- **Universal Coverage.** We aim to provide high-speed, fiber-optic-based internet service to every reachable business and residence in our service area.
-- **Net Neutrality.** LymeFiber will not throttle or otherwise interfere with your data.
+- **Universal Coverage.** We provide high-speed, fiber-optic-based internet service to every reachable business and residence in our service area.
+- **Net Neutrality.** LymeFiber does not throttle or otherwise interfere with your data.
 - **A Future-Proof Design.** Fiber-optic cable provides almost unlimited capacity for whatever new applications come along.
-- **Competitive Pricing.** The cost of our service will be competitive with similar service elsewhere in the region.
+- **Competitive Pricing.** The cost of our service is be competitive with similar service elsewhere in the region.
 - **Community Focus.** Bringing a needed service to our community is our primary goal.
 
 ## Learn more
