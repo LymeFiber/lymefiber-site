@@ -98,12 +98,13 @@ img { max-width: 100%; height: auto; }
 
 /* Header */
 .site-header { background: #fff; border-bottom: 3px solid var(--green); position: relative; z-index: 10; }
-.site-header__inner { max-width: var(--wide); margin: 0 auto; padding: 0.75rem 1rem; display: flex; align-items: center; gap: 1.5rem; }
+.site-header__inner { max-width: var(--wide); margin: 0 auto; padding: 0.75rem 1rem; display: flex; align-items: center; gap: 0.25rem; }
 .wordmark { display: block; line-height: 0; }
 .wordmark svg { height: 2.4rem; width: auto; }
 .menu-toggle { display: none; }
 
 .site-nav { display: flex; align-items: center; gap: 1rem; margin-left: auto; }
+.signup { white-space: nowrap; }
 .site-nav__list { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.25rem; }
 .site-nav__item { position: relative; }
 .site-nav summary {
@@ -124,7 +125,9 @@ img { max-width: 100%; height: auto; }
 .site-nav__sub a { display: block; padding: 0.45rem 0.7rem; border-radius: 4px; text-decoration: none; color: var(--text); }
 .site-nav__sub a:hover, .site-nav__sub a[aria-current='page'] { background: var(--green-tint); color: var(--green-dark); }
 
-@media (min-width: 860px) {
+/* The full menu needs about 996px to fit on one line; a scrollbar can use part of the right margin, and so can wider
+   fallback fonts. Keep 1000/999 in step with the matchMedia query in Header.astro. */
+@media (min-width: 1000px) {
   .site-nav__sub {
     position: absolute; top: calc(100% + 0.4rem); left: 0; min-width: 16rem;
     background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
@@ -133,7 +136,7 @@ img { max-width: 100%; height: auto; }
   .site-nav__item:last-child .site-nav__sub { left: auto; right: 0; }
 }
 
-@media (max-width: 859px) {
+@media (max-width: 999px) {
   .site-header__inner { flex-wrap: wrap; gap: 0.75rem; }
   .wordmark svg { height: 2rem; }
   .js .menu-toggle {
@@ -165,10 +168,10 @@ img { max-width: 100%; height: auto; }
 .site-search__results strong { display: block; color: var(--green-dark); }
 .site-search__results span { display: block; font-size: 0.92rem; color: var(--muted); }
 .site-search__results mark { background: #fbe7a1; color: inherit; padding: 0 0.1em; border-radius: 2px; }
-@media (min-width: 860px) {
+@media (min-width: 1000px) {
   .js .search-toggle--desktop { display: block; }
 }
-@media (max-width: 859px) {
+@media (max-width: 999px) {
   .js .search-toggle--mobile { display: block; margin-left: auto; }
   .js .search-toggle--mobile + .menu-toggle { margin-left: 0; }
 }
