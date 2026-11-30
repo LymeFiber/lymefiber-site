@@ -91,3 +91,5 @@ redirects:
     to: /favicon.svg
   - from: /apple-touch-icon-precomposed.png
     to: /favicon.svg
+  - from: /apple-touch-icon.png
+    to: /favicon.svg
