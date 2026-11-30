@@ -1,54 +1,89 @@
-# Edited in the site editor under Redirects. Exact addresses win over * rules; among * rules the first match wins.
 redirects:
-  # Plans
-  - { from: /service-plans-pricing-2/, to: /plans/ }
-  - { from: /service-plans-pricing-draft/, to: /plans/ }
-  - { from: /internet-broadband-fact-labels/, to: /plans/broadband-labels/ }
-  - { from: /machine-readable-labels/, to: /plans/broadband-labels/ }
-  # Getting connected
-  - { from: /signupforlymefiberservices/, to: "{{signup_url}}" }
-  - { from: /sign-up-for-lymefiber/, to: "{{signup_url}}" }
-  - { from: /signup-successful/, to: "{{signup_url}}" }
-  - { from: /1250-2/, to: /connect/installation/ }
-  - { from: /conduit-drops/, to: /connect/exterior/ }
-  # Phone
-  - { from: /voip-phone-service/, to: /phone/ }
-  - { from: /voip-phone-service-2/, to: /phone/ }
-  - { from: /current-internet-subscriber-requesting-phone-service/, to: /phone/ }
-  # Support
-  - { from: /faq/, to: /support/faq/ }
-  - { from: /system-upgrade-faq/, to: /support/ }
-  - { from: /contact-us/, to: /support/contact/ }
-  - { from: /lymefiber-billing-portal/, to: /support/ }
-  # About
-  - { from: /transition/, to: /about/transition/ }
-  - { from: /orford/, to: /about/expansion/ }
-  - { from: /career-opportunities/, to: /about/ }
-  # Documents and policies
-  - { from: /customer-documents/, to: /documents/ }
-  - { from: /policies-and-procedures/, to: /documents/ }
-  - { from: /terms-of-service/, to: /terms/ }
-  - { from: /privacy-policy/, to: /documents/ }
-  - { from: /lymefiber-subscriber-agreement-2/, to: /documents/ }
-  - { from: /lymefiber-acceptable-use-policy/, to: /documents/ }
-  - { from: /lymefiber-dmca-policy/, to: /documents/ }
-  - { from: /lymefiber-e911-legal-disclaimer/, to: /documents/ }
-  - { from: /power-outages-and-phone-service/, to: /documents/ }
-  - { from: /telephone-user-guide/, to: /documents/ }
-  - { from: /phone-letter-of-agency/, to: /documents/ }
-  - { from: /phone-letter-of-agency-loa/, to: /documents/ }
-  - { from: /installation-letter-of-permission-2/, to: /documents/ }
-  - { from: /underground-specs-and-contractor-list/, to: /documents/ }
-  # Uploaded files
-  - { from: /wp-content/uploads/2026/03/broadband-facts-labels-2026-03-20-5-51-PM.csv, to: /documents/broadband-facts-labels-2026-03-20-5-51-PM.csv }
-  # Anything else that was uploaded (old images and thumbnails)
-  - { from: /wp-content/uploads/*, to: /documents/ }
-  # Old news posts, categories and feeds
-  - { from: /2018/*, to: / }
-  - { from: /2019/*, to: / }
-  - { from: /2020/*, to: / }
-  - { from: /2021/*, to: / }
-  - { from: /2022/*, to: / }
-  - { from: /category/*, to: / }
-  - { from: /feed/*, to: / }
-  - { from: /feed/, to: / }
+  - from: /service-plans-pricing-2/
+    to: /plans/
+  - from: /service-plans-pricing-draft/
+    to: /plans/
+  - from: /internet-broadband-fact-labels/
+    to: /plans/broadband-labels/
+  - from: /machine-readable-labels/
+    to: /plans/broadband-labels/
+  - from: /signupforlymefiberservices/
+    to: '{{signup_url}}'
+  - from: /sign-up-for-lymefiber/
+    to: '{{signup_url}}'
+  - from: /signup-successful/
+    to: '{{signup_url}}'
+  - from: /1250-2/
+    to: /connect/installation/
+  - from: /conduit-drops/
+    to: /connect/exterior/
+  - from: /voip-phone-service/
+    to: /phone/
+  - from: /voip-phone-service-2/
+    to: /phone/
+  - from: /current-internet-subscriber-requesting-phone-service/
+    to: /phone/
+  - from: /faq/
+    to: /support/faq/
+  - from: /system-upgrade-faq/
+    to: /support/
+  - from: /contact-us/
+    to: /support/contact/
+  - from: /lymefiber-billing-portal/
+    to: /support/
+  - from: /transition/
+    to: /about/transition/
+  - from: /orford/
+    to: /about/expansion/
+  - from: /career-opportunities/
+    to: /about/
+  - from: /customer-documents/
+    to: /documents/
+  - from: /policies-and-procedures/
+    to: /documents/
+  - from: /terms-of-service/
+    to: /terms/
+  - from: /privacy-policy/
+    to: /documents/
+  - from: /lymefiber-subscriber-agreement-2/
+    to: /documents/
+  - from: /lymefiber-acceptable-use-policy/
+    to: /documents/
+  - from: /lymefiber-dmca-policy/
+    to: /documents/
+  - from: /lymefiber-e911-legal-disclaimer/
+    to: /documents/
+  - from: /power-outages-and-phone-service/
+    to: /documents/
+  - from: /telephone-user-guide/
+    to: /documents/
+  - from: /phone-letter-of-agency/
+    to: /documents/
+  - from: /phone-letter-of-agency-loa/
+    to: /documents/
+  - from: /installation-letter-of-permission-2/
+    to: /documents/
+  - from: /underground-specs-and-contractor-list/
+    to: /documents/
+  - from: /wp-content/uploads/2026/03/broadband-facts-labels-2026-03-20-5-51-PM.csv
+    to: /documents/broadband-facts-labels-2026-03-20-5-51-PM.csv
+  - from: /wp-content/uploads/*
+    to: /documents/
+  - from: /2018/*
+    to: /
+  - from: /2019/*
+    to: /
+  - from: /2020/*
+    to: /
+  - from: /2021/*
+    to: /
+  - from: /2022/*
+    to: /
+  - from: /category/*
+    to: /
+  - from: /feed/*
+    to: /
+  - from: /feed/
+    to: /
+  - from: /favicon.ico
+    to: /favicon.svg
