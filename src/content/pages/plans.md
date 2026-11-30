@@ -24,7 +24,7 @@ See the [Broadband Fact Labels](/plans/broadband-labels/) for the full details o
 
 \*To find out whether your address qualifies for Special Rural Wicked under federal guidelines, call [{{support_phone}}](tel:{{support_phone}}) or [{{tollfree_phone}}](tel:{{tollfree_phone}}).
 
-- If Wi-Fi doesn't reach every room in a larger home, you can add a mesh extenders starting at $7.70/month
+- If Wi-Fi doesn't reach every room in a larger home, you can improve the Wi-Fi using a mesh extender starting at $7.70/month
 - Residential phone lines: $25.00 per line per month, plus applicable taxes.
   Includes unlimited local and long-distance calling and voicemail.
   See [Phone Service](/phone/) for details.
