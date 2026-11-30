@@ -24,7 +24,7 @@ This is transitional. It should be cheap to run and easy to remove later.
 
 ## Non-goals
 
-- General analytics (page views, visitors, browsers). Not wanted here.
+- General analytics (page views, visitors, browsers). Not wanted here. *Amended 2026-11-29:* one exception, a count of total hits per day (no addresses, visitors or browsers), kept in the `daily` table.
 - Storing IP addresses or anything that identifies a visitor. (Anti-goal: the log must not become
   personal data.)
 - Alerting or emails.

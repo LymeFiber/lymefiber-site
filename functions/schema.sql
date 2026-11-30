@@ -1,5 +1,5 @@
 -- Traffic report log (D1 database lymefiber-traffic, bound as TRAFFIC_DB).
--- Apply once: npx wrangler@4.158.0 d1 execute lymefiber-traffic --remote --file functions/schema.sql
+-- Safe to re-run after adding a table (existing tables are left alone): npx wrangler@4.158.0 d1 execute lymefiber-traffic --remote --file functions/schema.sql
 CREATE TABLE IF NOT EXISTS hits (
   ts INTEGER NOT NULL,      -- time, UTC milliseconds
   host TEXT,                -- e.g. lymefiber.net, test.lymefiber.net
@@ -17,3 +17,11 @@ CREATE TABLE IF NOT EXISTS searches (
   query TEXT NOT NULL       -- the search text, at most 100 characters
 );
 CREATE INDEX IF NOT EXISTS searches_ts ON searches(ts);
+
+-- Total hits per day (pages, PDFs, 404s and redirects). Only a count: no addresses or referrers.
+CREATE TABLE IF NOT EXISTS daily (
+  day TEXT NOT NULL,        -- Eastern date, e.g. 2026-11-30
+  host TEXT NOT NULL,       -- site address
+  total INTEGER NOT NULL,
+  PRIMARY KEY (day, host)
+) WITHOUT ROWID;

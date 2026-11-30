@@ -1,4 +1,4 @@
-// Storage for the traffic report: one row per 404 or redirect, kept for seven days.
+// Storage for the traffic report: one row per 404 or redirect, and a count of all hits per day, kept for seven days.
 // `db` is the D1 binding TRAFFIC_DB (schema in functions/schema.sql).
 
 export const RETENTION_MS = 7 * 24 * 60 * 60 * 1000;
@@ -13,6 +13,36 @@ export async function logHit(db, { ts, host, path, status, target, referrer }) {
     .prepare('INSERT INTO hits (ts, host, path, status, target, referrer) VALUES (?, ?, ?, ?, ?, ?)')
     .bind(ts, cut(host), cut(path), status, cut(target), cut(referrer))
     .run();
+}
+
+const eastern = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' });
+
+/** The Eastern date of a time, as YYYY-MM-DD. */
+export const easternDay = (ts) => eastern.format(ts);
+
+/** Add one to the day's total hits for a site address. */
+export async function countHit(db, { ts, host }) {
+  await db
+    .prepare('INSERT INTO daily (day, host, total) VALUES (?, ?, 1) ON CONFLICT (day, host) DO UPDATE SET total = total + 1')
+    .bind(easternDay(ts), cut(host))
+    .run();
+}
+
+/**
+ * Delete daily totals that are out of range. The oldest day in the log is cut short partway
+ * through, so its whole-day total is dropped too rather than shown beside partial counts.
+ */
+export async function pruneDaily(db, now) {
+  await db.prepare('DELETE FROM daily WHERE day <= ?').bind(easternDay(now - RETENTION_MS)).run();
+}
+
+/** Daily totals for the retention period. */
+export async function recentDaily(db, now) {
+  const { results } = await db
+    .prepare('SELECT day, host, total FROM daily WHERE day > ?')
+    .bind(easternDay(now - RETENTION_MS))
+    .all();
+  return results;
 }
 
 /** Record a site search that found nothing. */

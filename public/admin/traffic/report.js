@@ -24,6 +24,9 @@ export function readToken(storage) {
 const when = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
 const dayLabel = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
+/** A day's counts: total hits / 404s / redirects. A dash means the total wasn't recorded. */
+export const dayCounts = (d) => `${d.total ?? '–'} / ${d.notFound} / ${d.redirects}`;
+
 function el(tag, attrs = {}, ...children) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
@@ -93,8 +96,8 @@ function view(data, state, render, load) {
   );
 
   const days = data.days.length
-    ? el('p', { class: 'days' }, 'Per day (404s / redirects): ',
-        data.days.map((d, i) => [i ? ' · ' : '', `${dayLabel(d.day)}: ${d.notFound} / ${d.redirects}`]))
+    ? el('p', { class: 'days' }, 'Per day (total hits / 404s / redirects): ',
+        data.days.map((d, i) => [i ? ' · ' : '', `${dayLabel(d.day)}: ${dayCounts(d)}`]))
     : null;
 
   const nfTable = notFound.length

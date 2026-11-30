@@ -15,7 +15,7 @@ Everything account-specific is listed here so the site can be handed on.
 | Editor login helper (Worker) | `lymefiber-cms-auth` → https://lymefiber-cms-auth.richard-e-brown.workers.dev | `public/admin/config.yml` (`backend.base_url`); source in `cms-auth/` |
 | Login helper allowed sites | `lymefiber-site.pages.dev, test.lymefiber.net, lymefiber.net, www.lymefiber.net` | `cms-auth/wrangler.toml` (`ALLOWED_DOMAINS`) |
 | GitHub OAuth App | "LymeFiber Site Editor", owned by GitHub user `richb-hanover`; callback `…workers.dev/callback` | Worker secrets `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` (set in Cloudflare dashboard) |
-| Traffic log database | Cloudflare D1 database `lymefiber-traffic` (tables `hits` and `searches`), bound to the Pages project as `TRAFFIC_DB` (Production and Preview) | Pages project → Settings → Bindings; schema in `functions/schema.sql` |
+| Traffic log database | Cloudflare D1 database `lymefiber-traffic` (tables `hits`, `searches` and `daily`), bound to the Pages project as `TRAFFIC_DB` (Production and Preview) | Pages project → Settings → Bindings; schema in `functions/schema.sql` |
 | Functions failure mode | **Fail open** (if the free daily limit of 100,000 Function requests is reached, the site is served as plain static files: pages and redirects keep working from `dist/_redirects`; only logging stops) | Pages project → Settings → Runtime |
 | Cloudflare ↔ GitHub link | GitHub app "Cloudflare Workers and Pages" installed on the **LymeFiber** organization, with `lymefiber-site` under Repository access | github.com/organizations/LymeFiber/settings/installations |
 
@@ -66,13 +66,14 @@ The repository belongs to the **LymeFiber** GitHub organization: `LymeFiber/lyme
 
 1. **Performs the redirects** from `src/data/redirects.yaml`. Cloudflare does not apply `_redirects` to requests that go through Functions, so the build writes the same rules to `functions/_lib/rules.generated.js` (git-ignored) and the middleware uses them, with the same matching code as the build (`functions/_lib/resolve.js`). `dist/_redirects` is still written, as a fallback if Functions stop (fail open).
 2. **Logs each redirect and 404** to D1: time, site address, path, status, redirect target and referring page. No IP addresses or browser details. Rows older than 7 days are deleted automatically.
+3. **Counts total hits per day** (pages, PDFs, 404s and redirects) for each site address, in the `daily` table. A count only, with no addresses or referrers.
 
 Editors see the log at `/admin/traffic/` (button in the editor). It calls `/api/traffic` (`functions/api/traffic.js`), which only answers people whose GitHub sign-in can push to the repository.
 
 **One-time setup** (already done if the table above has values):
 
 1. Create the database: `npx wrangler@4.158.0 d1 create lymefiber-traffic` (or Cloudflare dashboard → Storage & Databases → D1 → Create).
-2. Create the table: `npx wrangler@4.158.0 d1 execute lymefiber-traffic --remote --file functions/schema.sql`.
+2. Create the tables (safe to re-run; existing tables and data are left alone): `npx wrangler@4.158.0 d1 execute lymefiber-traffic --remote --file functions/schema.sql`.
 3. Pages project → Settings → Bindings → Add → D1 database: variable name `TRAFFIC_DB`, database `lymefiber-traffic`. Do this for Production and Preview.
 4. Pages project → Settings → Runtime → set **Fail open**.
 5. Redeploy (Deployments → ⋯ → Retry) so the binding takes effect.
@@ -102,6 +103,10 @@ The magnifying glass in the header opens a search box. It uses [Pagefind](https:
 2. Remove the `TRAFFIC_DB` binding from the Pages project and delete the `lymefiber-traffic` database.
 
 ## Change log
+
+### 2026-11-29
+
+- **Total hits per day in the Traffic report.** The daily counts now read total hits / 404s / redirects. The middleware adds to a count per day and site address in the new `daily` table; re-run `functions/schema.sql` to create it (step 2 of the [one-time setup](#traffic-report-and-redirects-pages-functions)). Until then the report shows – for the total. Each page view is one D1 write, out of the free 100,000 a day.
 
 ### 2026-11-24
 

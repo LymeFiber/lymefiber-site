@@ -7,16 +7,18 @@ const NOW = 1_800_000_000_000;
 /** A D1 stand-in recording inserts and deletes. `fail` makes every statement reject. */
 function fakeDb(fail = false) {
   const hits: unknown[][] = [];
+  const counts: unknown[][] = [];
   const deletes: unknown[][] = [];
   return {
     hits,
+    counts,
     deletes,
     prepare(sql: string) {
       return {
         bind: (...args: unknown[]) => ({
           run: async () => {
             if (fail) throw new Error('D1 down');
-            (sql.startsWith('INSERT') ? hits : deletes).push(args);
+            (sql.startsWith('INSERT INTO hits') ? hits : sql.startsWith('INSERT INTO daily') ? counts : deletes).push(args);
             return {};
           },
         }),
@@ -126,7 +128,7 @@ describe('pruning', () => {
   test('about one request in a hundred prunes old rows', async () => {
     const c = ctx('https://lymefiber.net/nope/', { status: 404 });
     await run(c, () => 0.001);
-    expect(c.db.deletes).toEqual([[NOW - 604800000], [NOW - 604800000]]);
+    expect(c.db.deletes).toEqual([[NOW - 604800000], [NOW - 604800000], ['2027-01-08']]);
   });
 
   test('other requests do not prune', async () => {

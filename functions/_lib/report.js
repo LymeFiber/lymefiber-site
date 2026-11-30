@@ -1,24 +1,32 @@
 // Summaries and access checks for the editors' traffic report (functions/api/traffic.js).
 
+import { easternDay } from './hits.js';
+
 const REPO_API = 'https://api.github.com/repos/LymeFiber/lymefiber-site';
 const CACHE_MS = 5 * 60 * 1000;
 const TOP_REFERRERS = 3;
 
-const easternDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' });
-
 const byCountThenPath = (a, b) => b.count - a.count || a.path.localeCompare(b.path);
 
-/** Group raw hits into the report's tables. */
-export function summarize(hits) {
+/** Group raw hits, and the daily total rows, into the report's tables. A day with no total recorded has total: null. */
+export function summarize(hits, daily = []) {
   const notFound = new Map();
   const redirects = new Map();
   const days = new Map();
 
-  for (const h of hits) {
-    const day = easternDay.format(h.ts);
-    const d = days.get(day) ?? { day, notFound: 0, redirects: 0 };
+  const dayRow = (day) => {
+    const d = days.get(day) ?? { day, total: null, notFound: 0, redirects: 0 };
     days.set(day, d);
+    return d;
+  };
 
+  for (const r of daily) {
+    const d = dayRow(r.day);
+    d.total = (d.total ?? 0) + r.total;
+  }
+
+  for (const h of hits) {
+    const d = dayRow(easternDay(h.ts));
     if (h.status === 404) {
       d.notFound++;
       const r = notFound.get(h.path) ?? { path: h.path, count: 0, firstSeen: h.ts, lastSeen: h.ts, refs: new Map() };

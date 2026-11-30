@@ -45,8 +45,8 @@ describe('summarize', () => {
       hit({ ts: t('2026-11-24T15:00:00Z'), status: 301, target: '/x/' }),
     ]);
     expect(s.days).toEqual([
-      { day: '2026-11-23', notFound: 1, redirects: 0 },
-      { day: '2026-11-24', notFound: 0, redirects: 1 },
+      { day: '2026-11-23', total: null, notFound: 1, redirects: 0 },
+      { day: '2026-11-24', total: null, notFound: 0, redirects: 1 },
     ]);
   });
 });
@@ -120,7 +120,7 @@ describe('GET /api/traffic', () => {
     const sql: string[] = [];
     return {
       sql,
-      prepare: (q: string) => ({ bind: () => ({ run: async () => { sql.push(q); return {}; }, all: async () => { sql.push(q); return { results: q.includes('FROM searches') ? searches : rows }; } }) }),
+      prepare: (q: string) => ({ bind: () => ({ run: async () => { sql.push(q); return {}; }, all: async () => { sql.push(q); return { results: q.includes('FROM searches') ? searches : q.includes('FROM daily') ? [] : rows }; } }) }),
     };
   };
   beforeEach(() => _clearEditorCache());

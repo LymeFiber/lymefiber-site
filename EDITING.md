@@ -166,6 +166,7 @@ You don't need to add the same address with and without the final `/`. `/old-pag
 
 The **Traffic report** shows the last 7 days of:
 
+- **Per day:** total hits / 404s / redirects for each day. Total hits are the pages and PDFs people opened, plus the 404s and redirects. It includes automated visitors such as search engines and scanners, and counts visits, not people. A dash (–) means there is no total for that day, such as days before counting began or the oldest day, which is only partly kept.
 - **Not found (404):** addresses people tried that don't exist on the site, how often, and which page linked to them (when the browser says).
 - **Redirects used:** old addresses that were sent on to a new page. This shows how many people still use old bookmarks.
 - **Searches that found nothing:** what people typed into the site's search box (the magnifying glass) when no page matched. If the same thing comes up often, consider adding it to the FAQ or to a page, using the words people search for.
