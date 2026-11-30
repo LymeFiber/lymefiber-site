@@ -198,6 +198,7 @@ main { display: block; min-height: 50vh; }
 .card:hover { border-color: var(--green); color: var(--text); }
 .card h2 { font-size: 1.35rem; margin: 0 0 0.3rem; }
 .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.home .page > :first-child { margin-top: 0; } /* the cards' padding already separates them from the page text */
 
 /* Documents */
 .doc-group h2 { margin-top: 2rem; }
