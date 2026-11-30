@@ -87,3 +87,5 @@ redirects:
     to: /
   - from: /favicon.ico
     to: /favicon.svg
+  - from: /favicon.png
+    to: /favicon.svg
