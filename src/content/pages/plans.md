@@ -15,28 +15,28 @@ See the [Broadband Fact Labels](/plans/broadband-labels/) for the full details o
 
 ## Residential service (monthly)
 
-| Plan                   | Speed (up and down) | Price   |
-| ---------------------- | ------------------- | ------- |
-| Basic Internet         | 100 Mbps            | $72.00  |
-| Standard Internet      | 300 Mbps            | $104.00 |
-| Wicked Internet        | 1 Gbps              | $134.00 |
-| Special Rural Wicked\* | 1 Gbps / 500 Mbps   | $124.00 |
+| Plan | Speed (up and down) | Price |
+| --- | --- | --- |
+| Basic Internet | 100 Mbps | $72.00 |
+| Standard Internet | 300 Mbps | $104.00 |
+| Wicked Internet | 1 Gbps | $134.00 |
+| Special Rural Wicked\* | 1 Gbps / 500 Mbps | $124.00 |
 
 \*To find out whether your address qualifies for Special Rural Wicked under federal guidelines, call [{{support_phone}}](tel:{{support_phone}}) or [{{tollfree_phone}}](tel:{{tollfree_phone}}).
 
-- If Wi-Fi doesn't reach every room in a larger home, you can add a mesh extender for $7/month.
+- If Wi-Fi doesn't reach every room in a larger home, you can add a mesh extenders starting at $7.70/month
 - Residential phone lines: $25.00 per line per month, plus applicable taxes.
   Includes unlimited local and long-distance calling and voicemail.
   See [Phone Service](/phone/) for details.
 
 ## Business service (monthly)
 
-| Plan              | Speed (up and down) | Price   |
-| ----------------- | ------------------- | ------- |
-| Basic Internet    | 100 Mbps            | $90.00  |
-| Standard Internet | 300 Mbps            | $124.00 |
-| Ultra Internet    | 500 Mbps            | $159.00 |
-| Wicked Internet   | 1 Gbps              | $250.00 |
+| Plan | Speed (up and down) | Price |
+| --- | --- | --- |
+| Basic Internet | 100 Mbps | $90.00 |
+| Standard Internet | 300 Mbps | $124.00 |
+| Ultra Internet | 500 Mbps | $159.00 |
+| Wicked Internet | 1 Gbps | $250.00 |
 
 - Business phone lines: $35.00 per line per month, plus applicable taxes.
   Includes unlimited local and long-distance calling and voicemail.
@@ -46,13 +46,13 @@ See the [Broadband Fact Labels](/plans/broadband-labels/) for the full details o
 
 ## Installation and activation (one-time)
 
-| Item                                             | Charge  |
-| ------------------------------------------------ | ------- |
-| Residential internet installation                | $99.00  |
-| Business internet installation                   | $150.00 |
-| Telephone activation (per line)                  | $30.00  |
-| Adding phone service later, no additional wiring | $30.00  |
-| Adding phone service later, wiring required      | $105.00 |
+| Item | Charge |
+| --- | --- |
+| Residential internet installation | $99.00 |
+| Business internet installation | $150.00 |
+| Telephone activation (per line) | $30.00 |
+| Adding phone service later, no additional wiring | $30.00 |
+| Adding phone service later, wiring required | $105.00 |
 
 ### Non-standard drops
 
