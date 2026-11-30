@@ -34,13 +34,13 @@ Here's what to expect:
 You can spread larger costs over several months on your monthly bill, interest free.
 Ask in advance by emailing [Billing@LymeFiber.net](mailto:billing@LymeFiber.net).
 
-| Amount Range      | Number of Monthly Installments | Down Payment (minimum) |
-| ----------------- | ------------------------------ | ---------------------- |
-| $0.01 – $299.99   | NONE                           | NONE                   |
-| $300 – $599.99    | 3 months                       | NONE                   |
-| $600 – $1,999.99  | 3 months                       | 50%                    |
+| Amount Range       | Number of Monthly Installments | Down Payment (minimum) |
+| ------------------ | ------------------------------ | ---------------------- |
+| $0.01 – $299.99    | NONE                           | NONE                   |
+| $300 – $599.99     | 3 months                       | NONE                   |
+| $600 – $1,999.99   | 3 months                       | 50%                    |
 | $2,000 – $2,399.99 | 6 months                       | 50%                    |
-| $2,400 +          | 12 months                      | 50%                    |
+| $2,400 +           | 12 months                      | 50%                    |
 
 ## Underground connections through existing conduit
 
