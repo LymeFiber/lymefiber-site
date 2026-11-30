@@ -5,7 +5,8 @@ permalink: /plans/broadband-labels/
 labels_csv: /documents/broadband-facts-labels-2026-03-20-5-51-PM.csv
 ---
 
-These Broadband Facts labels give clear, accurate information about the cost, speed and features of each LymeFiber internet plan. Select a plan to see its label.
+These Broadband Facts labels give clear, accurate information about the cost, speed and features of each LymeFiber internet plan.
+Select a plan to see its label.
 
 ## Residential plans
 

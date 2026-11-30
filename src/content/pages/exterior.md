@@ -5,85 +5,97 @@ permalink: /connect/exterior/
 labels_csv: ''
 ---
 
-LymeFiber’s connection to you has three main components: 
+Your connection has three parts:
 
 - the fiber cable that runs on public utility poles (known as the “fiber pass”)
 - the “drop” line that connects your home or business to the fiber pass, and
 - the NID (network interface device) on the outside, and the "ONT" or router inside the building
 
-**Aerial drop:** A standard aerial drop runs from the nearest public utility pole to your building.
-LymeFiber installs this for the standard installation fee, as long as the drop distance is no more than 400 feet.
-If you have an aerial drop that exceeds 400 feet or the
-drop is underground, you have a "non-standard drop".
+**Standard drop:** If your building is within 400 feet of the nearest public utility pole, the drop is included in the standard installation fee.
+This applies to an aerial drop, or to an underground drop through usable existing conduit (see below).
 
-**Non-standard drop:** If you think you need a non-standard drop, please review the options below. Customer service can more details on pricing on a case-by-case basis. Payment for non-standard drops can be added to your monthly bill in 3 to 12 month increments (interest free), depending on the total cost (see table below). Make a request for installment payments in advance by sending a request to [Billing@LymeFiber.net](mailto:billing@LymeFiber.net).
+**Non-standard drop:** If your drop is longer than 400 feet, or needs new underground conduit, you have a "non-standard drop".
+Every foot beyond 400 is charged at $1, aerial or underground.
+Call customer service at {{support_phone}} for pricing on your specific situation.
 
-## Non-standard drops
+## If your connection is long or underground
 
-Here is the process we use to install non-standard drops:
+Here's what to expect:
 
-- LymeFiber conducts a survey for every premise to determine how utilities are run. Our surveyor creates a quote based on the measurements.
-- Please be aware that the drop might not run along your driveway, or along the most direct route from the nearest utility pole.
-- Drops over 400 feet incur a charge of $1 per foot for additional footage - aerial or underground.
-- After reviewing the quote, if you would like to move forward with our service please send us a deposit for 50% of quoted amount.
-    - You may call our office at {{support_phone}} to make a deposit over the phone (credit card transactions are charged an additional $4.00 for processing fee).
-    - If you would prefer to pay by check please include a notation on the check describing the purpose. Please send check payments to {{postal_address}}.
+- A surveyor visits your property, measures how your utilities are run, and gives you a quote.
+- The best path for the drop might not run along your driveway, or along the most direct route from the nearest utility pole.
+- If you'd like to proceed, pay a 50% deposit:
+  - By phone at {{support_phone}} (credit card payments have a $4.00 processing fee).
+  - By check sent to {{postal_address}}.
+    Please note on the check what it is for.
 
 ## Installment payment plans
 
-| Amount Range | Number of Monthly Installments | Down Payment (minimum) |
-| --- | --- | --- |
-| $0.01 – $299.99 | NONE | NONE |
-| $300 – $599.99 | 3 months | NONE |
-| $600 – $1,999.99 | 3 months | 50% |
-| $1,200 – $2399.99 | 6 months | 50% |
-| $2,400 + | 12 months | 50% |
+You can spread larger costs over several months on your monthly bill, interest free.
+Ask in advance by emailing [Billing@LymeFiber.net](mailto:billing@LymeFiber.net).
 
-## Conduit installation and contractors
-
-[These contractors (PDF)](/documents/LymeFiber-Contractor-List-and-UG-Specs.pdf) have expressed an interest in performing underground work. LymeFiber provides this list as a convenience to premises owners. It is not a list of “recommended contractors” and so LymeFiber makes no representation about the capability, quality or pricing of these contractors. 
-
-It is the building owner’s responsibility to ensure all work is performed in accordance with our specifications. You can download the list along with our underground specifications [here](/documents/LymeFiber-Contractor-List-and-UG-Specs.pdf).
+| Amount Range      | Number of Monthly Installments | Down Payment (minimum) |
+| ----------------- | ------------------------------ | ---------------------- |
+| $0.01 – $299.99   | NONE                           | NONE                   |
+| $300 – $599.99    | 3 months                       | NONE                   |
+| $600 – $1,999.99  | 3 months                       | 50%                    |
+| $2,000 – $2,399.99 | 6 months                       | 50%                    |
+| $2,400 +          | 12 months                      | 50%                    |
 
 ## Underground connections through existing conduit
 
-- If you have usable conduit (clear of breaks or debris and with functioning pull string) in place and are within 400 feet of the nearest utility pole, we can complete the exterior connection at no additional cost. Longer connections in existing conduit are treated the same as aerial drops. Drops over 400 feet incur a charge of $1 per foot for additional footage aerial or underground.
-- If you plan to install conduit with a pull string by hiring your own contractor please contact us to let us know that you intend to do so.
+- If you have usable conduit (clear of breaks or debris and with a working pull string), the drop is treated the same as an aerial drop: included up to 400 feet.
+- If you plan to hire your own contractor to install conduit with a pull string, please let customer service know first.
 
-**NOTE:** It may be possible to get a pull string through your existing conduit by yourself or by hiring a contractor (usually an electrician.). If you do so:
+**NOTE:** You may be able to get a pull string through your existing conduit yourself, or by hiring a contractor (usually an electrician).
+If you do:
 
--   Shorter, newer, and wider conduits are the best for this.
--   Some people have used a shop vac and/or leaf blower. [Here are some guidelines](https://www.doityourself.com/forum/communications-voice-radio-data-communications/427655-using-shop-vac-pull-string-thru-conduit.html).
+- Shorter, newer, and wider conduits are the best for this.
+- Some people have used a shop vac and/or leaf blower. [Here are some guidelines](https://www.doityourself.com/forum/communications-voice-radio-data-communications/427655-using-shop-vac-pull-string-thru-conduit.html).
+- In shorter underground drops, rigid snakes can sometimes be used to install a pull string.
 
-In shorter underground drops, rigid snakes can sometimes
-be used to install a pull string.
+## Do I need conduit?
 
-## When conduit is required
+1. If your power and phone lines come in underground, your fiber will too, so you'll need conduit from the utility pole to your building.
+2. The National Electrical Safety Code says existing utilities set the precedent for new ones, and LymeFiber follows that practice.
+   Fiber is not run overhead if it would be the only line there.
+3. Fiber on its own isn't strong enough to survive falling branches.
+   Customers whose fiber was run overhead alone saw frequent storm damage and repairs, and eventually installed conduit anyway.
+4. Fiber cannot share a conduit that has power in it.
+5. Fiber can share a conduit with a phone line, _provided:_
+   - the conduit is big enough to add the fiber (a 2 inch conduit can usually hold 2 lines);
+   - there is a pull string that meets the specifications below; and
+   - there are no pedestals along the conduit path owned by other utilities.
+6. LymeFiber cannot and will not touch other utilities' cables, even abandoned ones, to pull fiber through a conduit.
+   If you want to abandon an existing cable to make room, you can use that cable to pull your own string through, and the fiber can then be pulled in with your string.
 
-1.  LymeFiber follows the existing utilities to a structure. If those utilities are underground, the drop fiber must be installed in conduit from the utility pole to the building.
-2. The National Safety Electrical Code provides that existing utilities set the precedent for installations of additional utilities, and LymeFiber’s policy is to follow that practice. We do not install fiber aerially if we are the only utility doing so.
-3. Without other utilities "above", the drop fiber is not strong enough to survive brances falling on it.
-Experience shows that when we have not followed the
-policy, damage from storms and other issues resulted
-in frequent repair and replacement, and that those customers eventually installed conduit instead.
-4.  Fiber cannot be shared in a conduit that has power in it.
-5.  Fiber can be shared in conduit with phone, _provided:_ 
-    - the conduit is big enough to accommodate the addition of fiber (a 2 inch conduit can usually accommodate 2 lines); 
-    - a pull string is present that meets ouR specifications (below); and
-    - there are no pedestals along the conduit path owned by other utilities.
-6.   LymeFiber cannot and will not touch other utility's cables. We will not use an existing, even abandoned, cable to pull our fiber through an existing conduit. If a homeowner wishes to abandon an existing cable to make room for our fiber, they can use that cable to pull their own string through. We can then use that string to pull our cable through the conduit.
+## Conduit installation and contractors
+
+[This list of contractors and underground specifications (PDF)](/documents/LymeFiber-Contractor-List-and-UG-Specs.pdf) names contractors who have expressed an interest in underground work.
+It is provided as a convenience and is not a list of “recommended contractors”: LymeFiber makes no representation about their capability, quality or pricing.
+
+As the building owner, you're responsible for making sure all work meets the specifications below.
 
 ## Conduit specifications
 
--  _Whoever is doing the excavation work must first Premark the area and then call DIG SAFE! (811) It is the law._
+If you or your contractor are installing conduit, here's what it needs:
+
+- _Whoever is doing the excavation work must first premark the area and then call DIG SAFE! (811) It is the law._
 - Conduit should go from the utility pole nearest to your house and follow the route of other underground utilities.
-- Conduit must be a minimum of 1.5 inch diameter for distances under 300 feet. For a run longer than 300 feet, 2 inch diameter conduit should be installed. Conduit must be “schedule 40 electrical” (not water pipe), and use long sweeps (not 90-degree elbows or “L” shaped angles)
-    - Fiber cannot be bent at sharp angles as it will degrade the signal and will ultimately break.
-    - If you have an extremely long run, please call our office for further instructions.
-- Conduit over 400 feet require intermediate pull boxes or pedestals. Please call our office to discuss your specific circumstance before construction commences so we can ensure proper design and installation.
-- Conduit must come up at least 1.5 to 2 feet above grade at both the house and pole and be secured both to the pole and to the house or backboard. Also, conduit on the pole side must come up in the same quadrant (same side of the pole) as existing services. Conduit on the house side **_MUST_** come up on the outside of the house.
--  Conduit should be trenched 18-24 inches deep.
--  Customers **_MUST_** install a tracer wire (14-16 gauge coated on top of the conduit for Dig Safe and future location, as LymeFiber does **NOT** use “toneable” cable.
--  Pull strings should have a 210-250lb tensile-strength.
--  The pull string should extend at least 2 feet beyond the ends of the conduit and be tied around the outside of the conduit with an unglued cap over the ends of the conduit to prevent water from entering. After fiber is installed, we use a specialized putty to plug the conduit.
-- No weather heads please. There is too high a risk for the fiber to break and interrupt service.
+- Conduit must be a minimum of 1.5 inch diameter for distances under 300 feet.
+  For a run longer than 300 feet, 2 inch diameter conduit should be installed.
+  Conduit must be “schedule 40 electrical” (not water pipe), and use long sweeps (not 90-degree elbows or “L” shaped angles).
+  - Fiber cannot be bent at sharp angles: that degrades the signal, and the fiber will eventually break.
+  - If you have an extremely long run, please call customer service for further instructions.
+- Conduit over 400 feet requires intermediate pull boxes or pedestals.
+  Please call customer service before construction begins to discuss your situation, so the design and installation are right.
+- Conduit must come up at least 1.5 to 2 feet above grade at both the house and pole and be secured both to the pole and to the house or backboard.
+  Conduit on the pole side must come up in the same quadrant (same side of the pole) as existing services.
+  Conduit on the house side **_MUST_** come up on the outside of the house.
+- Conduit should be trenched 18-24 inches deep.
+- You **_MUST_** install a tracer wire (14-16 gauge, coated) on top of the conduit for Dig Safe and future location, as LymeFiber does **NOT** use “toneable” cable.
+- Pull strings should have a 210-250lb tensile strength.
+- The pull string should extend at least 2 feet beyond the ends of the conduit and be tied around the outside of the conduit, with an unglued cap over the ends to keep water out.
+  After the fiber is installed, the conduit is plugged with a specialized putty.
+- No weather heads, please.
+  They make the fiber too likely to break and interrupt your service.

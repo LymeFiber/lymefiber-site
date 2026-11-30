@@ -1,22 +1,18 @@
 ---
 title: Fiber Internet for Lyme, Orford & Hanover
-description: A community-focused network with symmetrical speeds from 100 Mbps to 1 Gbps, no data caps, built by your neighbors.
+description: Fast, reliable fiber internet at home or work — the same speed up and down, no data caps, built and owned by your neighbors.
 permalink: /
 labels_csv: ''
 ---
 
-## What is LymeFiber?
+## Fiber internet for your home or business
 
-LymeFiber is a community-centered project offering fiber-optic Internet data service to residences, businesses, and public organizations in Lyme, and now in Orford and Hanover. Levels of service range from 100 Mbps up to 1 Gbps. All service is symmetrical (same speed upload and download) and is free of data caps. Monthly rates begin at $72.
+If you live or work in Lyme, or parts Orford or Hanover, you can get fiber-optic internet from 100 Mbps up to 1 Gbps.
+Upload as fast as you download, with no data caps and no contracts, starting at $72 a month.
 
-Residential and business phone lines are available as an option starting at $25 per month.
+Want a phone line too?
+Add one for $25 a month (home) or $35 (business).
 
-For more information, see our [Frequently Asked Questions](/support/faq/).
-
-## Our goals
-
-- **Universal Coverage.** We aim to provide high-speed, fiber-optic-based Internet service to every reachable business and residence in our service area.
-- **Net Neutrality.** LymeFiber does not throttle or otherwise interfere with your data.
-- **A Future-Proof Design.** Fiber-optic cable provides almost unlimited capacity for whatever new applications come along.
-- **Competitive Pricing.** The cost of our service is competitive with similar service elsewhere in the region.
-- **Community Focus.** Bringing a needed service to our community is our primary goal.
+See [what you can count on](/about/) from a network owned by your neighbors.
+Have questions?
+See the [Frequently Asked Questions](/support/faq/).

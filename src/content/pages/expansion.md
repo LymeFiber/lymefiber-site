@@ -5,19 +5,21 @@ permalink: /about/expansion/
 labels_csv: ''
 ---
 
-LymeFiber was created to bring reliable high-speed internet to communities that have been underserved for years. Our network supports working from home, online learning, telehealth and modern home technology, and we take pride in serving our neighbors with responsive, local support.
+If you've been stuck with slow or unreliable internet, fiber is now available on many roads in Orford and Hanover.
+Work from home, stream, take classes, or see your doctor online, with responsive support from people nearby.
 
-Our basic service delivers **100 Mbps symmetrical speeds for $72 per month**, with plans up to **1 Gigabit per second**. Optional telephone service, which can replace your Consolidated or Topsham bill, is **$25 per month**. See [Plans & Pricing](/plans/).
+Basic service gives you **100 Mbps up and down for $72 per month**, with plans up to **1 Gigabit per second**.
+Optional telephone service, which can replace your Consolidated or Topsham bill, is **$25 per month**.
+See [Plans & Pricing](/plans/).
 
 [Check your address and sign up]({{signup_url}})
 
 ## Why households choose LymeFiber
 
-- Symmetrical upload and download speeds
+- Upload as fast as you download, great for video calls
 - No data caps or throttling
-- Locally built and operated
+- Owned by your neighbors, with local support
 - Reliable service during peak hours and storms
-- Optional telephone service for $25 per month
 
 ## Orford
 
@@ -33,17 +35,17 @@ Fiber internet is now available in select areas of Orford, north from the Lyme/O
 
 ## Hanover
 
-LymeFiber has facilities in Hanover which cover portions of these roads: 
+Fiber internet is now available in select areas of Hanover, south from the Lyme border including:
 
-- River Road north of Purling Brooks Drive to the Lyme town line
-- Rennie Road from Goose Pond to Hanover Center Road
+- River Road
+- Rennie Road
 - Fern Lane (off Rennie Road)
-- Hanover Center Road from Goodfellow to Lyme town line
-- Dairy Lane, Thompson Road, Ferson Road off Hanover Center Road
+- Hanover Center Road
+- Dairy Lane, Thompson Road, Ferson Road
 - Three Mile Road
-- Old Dana Road from Three Mile Road to Ruddsboro Road
-- Ruddsboro Road from Chandler to Lebanon town line
-- Saddle Run Road, off Stevens Road
-- Trescott Road from Grasse Road to Partridge Lane
+- Old Dana Road
+- Ruddsboro Road
+- Saddle Run Road
+- Trescott Road
 
 Hanover residents can [check their address]({{signup_url}}) or email [{{support_email}}](mailto:{{support_email}}).

@@ -8,44 +8,45 @@ Please review this information before subscribing and scheduling installation.
 
 ## 1. How the process works
 
-The first step is to sign up using our [online subscription form]({{signup_url}}). That puts you in our database and in line for a connection. You will not be billed until your service is fully installed.
+Start by [signing up online]({{signup_url}}).
+That holds your place in line for a connection.
+You won't be billed until your service is fully installed.
 
-When we receive your subscription, we survey your property to see whether you qualify for a standard outside connection or need something more. Please read [Exterior Connection](/connect/exterior/) so you know what to expect. Once the cable has been run from the nearest pole to the box on your building, we'll call you to schedule the full installation. **You must be home for the full installation.**
+After you sign up, a surveyor visits your property to plan the best route for your connection and let you know if anything beyond a standard connection is needed.
+Read [Exterior Connection](/connect/exterior/) so you know what to expect.
+Once the cable has been run from the nearest pole to the box on your building, you'll get a call to schedule the full installation. **You must be home for the full installation.**
 
 ## 2. Installation
 
-Installation costs $99 for residences and $150 for businesses. Large or complex installations are charged an additional $75 per hour for work beyond two hours.
+Installation costs $99 for homes and $150 for businesses; see [Plans & Pricing](/plans/) for all one-time charges.
 
-We connect any building within 400 feet of the nearest drop connection point on a utility pole with an aerial fiber-optic cable at no additional charge. Buildings farther away, or that need underground cable, may have additional fees, which can be paid over several months. See [Exterior Connection](/connect/exterior/) for details.
+If your building is within 400 feet of the nearest utility pole, the outside connection is included at no extra charge.
+Longer or underground connections may cost more, and you can pay over several months.
+See [Exterior Connection](/connect/exterior/) for details.
 
 ![The Network Interface Device (NID): a small box mounted on the outside of the house](/images/nid.jpg)
 
 Installation includes mounting a small box called an NID (Network Interface Device) on the outside of your building, usually next to your existing utility connections.
-Our technicians run a high-capacity data cable from the NID to one location of your choice inside.
+You choose where the connection comes inside; the technician runs a high-capacity data cable to a single location of your choice.
 
-**Wi-Fi router:** Inside your home, the installers
-connect the NID to LymeFiber "ONT" in your home.
-This acts as the Wi-Fi router.
-It also includes Ethernet ports if you wish to add
-your own networking equipment
+**Wi-Fi router:** Inside, the installer connects the NID to your Wi-Fi router (called an "ONT").
+The ONT also has Ethernet ports if you want to plug in your own networking equipment.
 
-**Battery backup:** Installers connect a battery backup for your phone service so you can still make calls during a power outage. LymeFiber can supply larger batteries at extra cost, or you can add your own emergency power. **The LymeFiber battery does not power your router or telephone set.** To keep them working during an outage, buy an uninterruptible power supply (UPS) from any electronics store. See also [Power Outages and Phone Service](/documents/LymeFiber-Power-Outages-and-Phone-Service.pdf).
+**Battery backup:** If you have phone service, the installer connects a battery backup so you can still make calls during a power outage.
+It does not power your router.
+See [Phone Service](/phone/) for how long it lasts and how to keep your internet running in an outage.
 
 ## 3. Internet service
 
-LymeFiber offers a choice of [internet speeds](/plans/). Unlike cable or DSL, our service is symmetrical: you send files and video as fast as you receive them. There are no long-term contracts.
-You can upgrade or downgrade at any time by emailing [{{support_email}}](mailto:{{support_email}}).
+Choose the [speed](/plans/) that fits how you use the internet.
+Unlike cable or DSL, you upload as fast as you download.
+There are no long-term contracts, and you can change speeds at any time.
 
-## 4. Phone service
+## 4. Phone service and keeping your number
 
-Phone service includes unlimited local and domestic long-distance calling and several calling features. Voicemail is included at no extra cost, with the option to receive messages as email attachments. There is a one-time activation fee of $30 per line, and transferring your service takes about 10 business days. Telephone user guides are emailed once your lines have been transferred.
-
-## 5. Keeping your phone number
-
-You **can** keep your current phone number, but please **do not cancel** your current phone service. We'll handle the process of moving your old number while we transfer your number. You'll need to complete a [Letter of Agency](/documents/LymeFiber-Phone-Letter-of-Agency-(LOA).pdf). Your account with your old provider must be current and in good standing, and the transfer takes 10 days or more.
-
-If you need to change the date or time of a scheduled phone transfer visit, tell us **at least 48 hours ahead**. Without that notice, your number may not switch over properly: you could lose the ability to receive calls on the scheduled day and to place calls the following day.
-
-Two weeks after your LymeFiber phone service is installed, call your former phone provider to make sure they've stopped billing you.
+You **can** keep your current phone number.
+Please **do not cancel** your current phone service; the switch is handled for you.
+Phone activation is $30 per line.
+See [Phone Service](/phone/) for what's included, how the number transfer works, and what to do if you need to reschedule.
 
 [Sign up for LymeFiber]({{signup_url}})

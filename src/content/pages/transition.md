@@ -5,34 +5,45 @@ permalink: /about/transition/
 labels_csv: ''
 ---
 
-In December 2026, LymeFiber will work with a new network operator to handle operations, technical and billing support, and repairs for our customers. As we move closer to the transition date, this page will provide more specific information about the changes.
+Starting in December 2026, WCVT will handle your support, repairs, and billing.
+Your price, speed, and phone number stay the same.
+As the transition date gets closer, this page will have more specific information.
 
 ## What is not changing
 
--   Your pricing and internet speeds will stay the same
--   Your phone number will stay the same, if you have LymeFiber phone service,
--   The entire LymeFiber network will remain owned and governed by the same group of local Lyme residents who originally built the network, and who commit to put our community first.
+- Your pricing and internet speeds will stay the same.
+- If you have LymeFiber phone service, your phone number will stay the same.
+- The network stays owned and governed by the same local residents who built it.
+  See [About LymeFiber](/about/).
 
 ## What is changing
 
-Since the beginning, LymeFiber has always relied on an external partner to operate our network. Those external partners do the vast majority of the work to maintain the network and deliver service to our customers, answer questions, and handle billing.
-Starting in December 2026, the operating partner for the LymeFiber network will change to [Waitsfield and Champlain Valley Telecom](https://www.wcvt.com/) (WCVT). In practical terms, this means:
+LymeFiber has always used an outside partner for day-to-day operations: maintaining the network, answering questions, and handling billing.
+That partner is changing to [Waitsfield and Champlain Valley Telecom](https://www.wcvt.com/) (WCVT).
+In practical terms:
 
--   The team you call for customer service and technical support will be WCVT staff.
--   The technicians who come to your home for installations and repairs will be from WCVT.
--   Your bill will come from WCVT’s billing system.
+- The team you call for customer service and technical support will be WCVT staff.
+- The technicians who come to your home for installations and repairs will be from WCVT.
+- Your bill will come from WCVT’s billing system.
 
-WCVT is an over 100-year-old, family-owned telecommunications company based in Waitsfield, Vermont, with a long track record of providing excellent, responsive, and customer-focused internet and phone service to rural New England communities. You can read more about WCVT at [their website](https://www.wcvt.com/).
-We are confident that LymeFiber customers will be pleased with this change to the day-to-day operation of our network.
+WCVT is an over 100-year-old, family-owned telecommunications company based in Waitsfield, Vermont, with a long track record of providing excellent, responsive, and customer-focused internet and phone service to rural New England communities.
+You can read more about WCVT at [their website](https://www.wcvt.com/).
 
-## What comes next
+## What you'll need to do
 
-There is nothing you need to do right now. Over the coming weeks, we will send a few more updates with specifics, including:
+You'll get email updates with the specifics.
+Expect to:
 
--   Steps customers will need to take as part of the billing system and phone service transitions. Because we are changing providers, customers will need to re-enter payment information for the new billing system and, for phone customers, save any voicemails you want to keep. We will provide more detailed instructions for doing this later this month.
--   There will be a brief service outage at the moment of transition. We will let everyone know when this outage will occur as early as possible, and with a second notice the day of the transition. We will schedule the switchover sometime in the month of December. Our current plan is for minimal disruption and that the outage will not occur around the holidays.
--   There will be a hold on new installations. LymeFiber may need to pause in acting on new installations for a month or two. We encourage people to continue to sign up for service, but please know that new installation requests made after that date may not be acted on immediately. 
+- **Re-enter your payment information** in the new billing system.
+  See [Your billing info](/about/billing/).
+- **Save any voicemails you want to keep**, if you have phone service.
+- **Expect a brief outage** at the moment of the switchover, sometime in December, planned for minimal disruption and not around the holidays.
+  You'll get notice as early as possible, and a second notice on the day.
+- **Allow extra time for new installations.** New installations may be paused for a month or two.
+  Please keep signing up, but know that new requests may not be acted on immediately.
 
 ## Questions?
 
-Please send any questions you have to [{{transition_email}}](mailto:{{transition_email}}). As we answer questions, we will also add them to this page so all can see. Thank you for being a LymeFiber customer.
+Please send any questions to [{{transition_email}}](mailto:{{transition_email}}).
+Answers will be added to this page so everyone can see them.
+Thank you for being a LymeFiber customer.

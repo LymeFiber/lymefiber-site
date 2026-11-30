@@ -1,33 +1,47 @@
 ---
 title: Frequently Asked Questions
-description: 'Answers to common questions about LymeFiber: our goals, why fiber, our timeline, and who we are.'
+description: 'Answers to common questions about LymeFiber: where service is available, speeds and prices, contracts, phone numbers, power outages, and who runs the network.'
 permalink: /support/faq/
 labels_csv: ''
 ---
 
-## Our Goals
+## Can I get LymeFiber at my address?
 
-LymeFiber is a community-centered project offering fiber-optic Internet data service to residences, businesses, and public organizations in Lyme
-and neighboring towns.
-Levels of service range from 100 Mbps up to 1 Gbps. All service is the same speed upload and download, and free of data caps.
+LymeFiber serves homes, businesses and public organizations in Lyme, and parts of Orford and Hanover. [Check your address and sign up]({{signup_url}}), or see the roads served in [Orford & Hanover](/about/expansion/).
 
-Monthly rates begin at $72. Residential and business phone lines are available as an option starting at $25 per month.
+## How fast is it, and what does it cost?
 
-Our goals are:
+Plans range from 100 Mbps up to 1 Gbps, with the same speed for upload and download, and no data caps.
+Internet starts at $72 a month, and phone lines at $25.
+See [Plans & Pricing](/plans/).
 
--   **Universal Coverage.** We aim to provide high-speed, fiber-optic-based Internet service to every reachable business and residence in Lyme and
-   portions of neighboring towns, Hanover and Orford.
--   **Net Neutrality.** LymeFiber does not throttle or otherwise interfere with your data.
--   **A Future-Proof Design.** Fiber-optic cable provides almost unlimited capacity for whatever new applications come along.
--   **Competitive Pricing.** The cost of our service is competitive with similar service elsewhere in the region.
--   **Community Focus.** Bringing a needed service to Lyme – our community – is our primary goal.
+## Do I have to sign a contract?
 
-## Who We Are
+No.
+There are no contracts, and you can change your speed at any time with a phone call or an email to [{{support_email}}](mailto:{{support_email}}).
 
-LymeFiber LLC has built on the work of Committee for Fiber Optic Infrastructure in Lyme (CFOIL), a group of Lyme residents who recognized the  need for modern high-speed Internet service throughout the town. Members of the committee include Rich Brown, Stephen Campbell, Simon Carr, Jack Elliott, Lee Larson, Chris Lea, Andy Lumley, Aaron Rich, James Ricker, David Roby, Mark Schiffman, and Walt Swift. The Lyme Foundation supported early exploratory stages of the project. 
+## Can I keep my phone number?
 
-Today, the LymeFiber Managers supervise
-the Design/Build/Operate (DBO) firm,
-[Waitsfield and Champlain Valley Telecom](https://www.wcvt.com/),
-that actively handles our installations, repairs,
-billing, and customer support.
+Yes.
+Please don't cancel your current service; we handle the transfer for you.
+See [Keeping your number](/phone/).
+
+## What happens during a power outage?
+
+If you have phone service, a battery backup keeps your phone line working for about 8 hours.
+It doesn't power your router.
+See [Phone Service](/phone/) and [Power Outages and Phone Service](/documents/LymeFiber-Power-Outages-and-Phone-Service.pdf).
+
+## Why fiber?
+
+Fiber-optic cable has almost unlimited capacity, so your connection keeps up with new devices and services for years to come.
+It also avoids the static and weather damage that affect old copper lines.
+
+## Who runs LymeFiber?
+
+LymeFiber LLC built on the work of the Committee for Fiber Optic Infrastructure in Lyme (CFOIL), a group of Lyme residents who recognized the need for modern high-speed internet service throughout the town.
+Members of the committee include Rich Brown, Stephen Campbell, Simon Carr, Jack Elliott, Lee Larson, Chris Lea, Andy Lumley, Aaron Rich, James Ricker, David Roby, Mark Schiffman, and Walt Swift.
+The Lyme Foundation supported early exploratory stages of the project.
+
+Today, the LymeFiber Managers oversee the Design/Build/Operate (DBO) firm, [Waitsfield and Champlain Valley Telecom](https://www.wcvt.com/), who handle your installation, repairs, billing, and support calls.
+See [About LymeFiber](/about/).

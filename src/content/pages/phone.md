@@ -5,7 +5,10 @@ permalink: /phone/
 labels_csv: ''
 ---
 
-LymeFiber phone service carries your calls over our fiber network (VoIP) instead of old copper wires. Local and long-distance calling are included in the monthly price, with no hidden fees. See [Plans & Pricing](/plans/) for rates.
+Your calls travel as Voice-over-IP (VoIP) calls over fiber instead of old copper wires, so they sound clearer.
+Your service includes unlimited local and domestic long-distance calling and several calling features in the monthly price, with no hidden fees.
+Voicemail is included too, and you can have messages sent to your email so you can listen when you're away from home.
+See [Plans & Pricing](/plans/) for rates and the [included calling features](/images/Phone-Service.png).
 
 ## Set up is quick and easy
 
@@ -23,26 +26,50 @@ Plug your phone cord into the grey port labeled **Phone 1**.
 
 ### Step 3
 
-Pick up your phone, listen for a dial tone, and make a test call. If the call goes through, you're all set.
+Pick up your phone, listen for a dial tone, and make a test call.
+If the call goes through, you're all set.
 
-If you've completed all three steps, your activation date has passed, and you're still having trouble, please call us at [{{support_phone}}](tel:{{support_phone}}).
+If you've completed all three steps, your activation date has passed, and you're still having trouble, please call [{{support_phone}}](tel:{{support_phone}}).
 
-> A LymeFiber technician makes a test call shortly after your scheduled activation time. You don't need to answer it, or even have your phone plugged in. We're checking that your number now runs through our equipment and no longer through your previous provider.
+> A LymeFiber technician makes a test call shortly after your scheduled activation time.
+> You don't need to answer it, or even have your phone plugged in.
+> It's just a check that your number has switched over correctly.
+
+## Keeping your number
+
+- You **can** keep your current number.
+  Please **do not cancel** your current phone service; disconnecting your old line is handled for you when your number is transferred.
+- Complete and return the [Letter of Agency](</documents/LymeFiber-Phone-Letter-of-Agency-(LOA).pdf>).
+  Your account with your old provider must be current and in good standing.
+- Transferring an existing number takes about 10 business days.
+  A new number can be set up within 48 hours.
+- Need to reschedule your phone transfer visit?
+  Give at least **48 hours' notice**.
+  Without it, your number may not switch over properly: you could lose the ability to receive calls on the scheduled day and to place calls the following day.
+- You'll be told when the transfer is complete, and telephone user guides are emailed to you then.
+  About two weeks later, call your former phone provider to make sure they've stopped billing you.
 
 ## Good to know
 
-**Keeping your number.** A new phone number can be set up within 48 hours. Transferring your existing number takes up to 10 days. **Do not** disconnect your current number before the transfer date. We'll tell you when the transfer is complete so you can make sure your former phone company stops billing you. You'll need to complete a [Letter of Agency](/documents/LymeFiber-Phone-Letter-of-Agency-\(LOA\).pdf).
+**Battery backup.** The battery keeps your phone line working for about 8 hours if the power goes out.
+Larger batteries are available at extra cost, or you can add your own emergency power.
+The battery does not power your router, cordless phones or their bases.
+Keep a phone that doesn't need wall power for outages, just as with a landline, and to keep your internet running, buy an uninterruptible power supply (UPS) from any electronics store.
+See [Power Outages and Phone Service](/documents/LymeFiber-Power-Outages-and-Phone-Service.pdf) and the [E911 Disclaimer](/documents/LymeFiber-E911-Legal-Disclaimer.pdf).
 
-**Phone jacks.** Jacks throughout the house won't work unless the fiber terminal (ONT) is connected to your house wiring. Wiring other jacks is billable, can affect call quality, and can cause outages if a power surge travels into the ONT through the phone lines.
+**Phone jacks.** Jacks throughout the house won't work unless the fiber terminal (ONT) is connected to your house wiring.
+Wiring other jacks is billable, can affect call quality, and can cause outages if a power surge travels into the ONT through the phone lines.
 
-**Battery backup.** The battery keeps your phone line working for about 8 hours if the power goes out. It does not power cordless phones or their bases, so keep a phone that doesn't need wall power for outages, just as with a landline. See [Power Outages and Phone Service](/documents/LymeFiber-Power-Outages-and-Phone-Service.pdf) and the [E911 Disclaimer](/documents/LymeFiber-E911-Legal-Disclaimer.pdf).
+**Home security systems** can work with digital phone service.
+Check with your security company.
 
-**Home security systems** can work with digital phone service. Check with your security company.
+**Spam calls.** Register your number with the [National Do Not Call Registry](https://www.donotcall.gov/).
+LymeFiber also works with [Nomorobo](https://www.nomorobo.com/); create an account on their website to enroll.
 
-**Spam calls.** Register your number with the [National Do Not Call Registry](https://www.donotcall.gov/). LymeFiber also works with [Nomorobo](https://www.nomorobo.com/); create an account on their website to enroll.
-
-**Clearer calls.** Copper phone lines pick up static from rain and damage from mice chewing wires. VoIP over fiber avoids both.
+**Clearer calls.** Copper phone lines pick up static from rain and damage from mice chewing wires.
+VoIP over fiber avoids both.
 
 ## Get phone service
 
-Already a LymeFiber internet customer, or signing up now? [Sign up for phone service]({{signup_url}}). For help using voicemail and calling features, see the [Telephone User Guide](/documents/LymeFiber-Telephone-Service-User-Guide.pdf).
+Already a LymeFiber internet customer, or signing up now? [Sign up for phone service]({{signup_url}}).
+For help using voicemail and calling features, see the [Telephone User Guide](/documents/LymeFiber-Telephone-Service-User-Guide.pdf).

@@ -4,7 +4,7 @@ description: How to reach LymeFiber customer service by phone, email or mail, an
 permalink: /support/contact/
 ---
 
-## LymeFiber Customer Service
+## Talk to a person
 
 **Phone:** [{{support_phone}}](tel:{{support_phone}})
 **Toll free:** [{{tollfree_phone}}](tel:{{tollfree_phone}})
@@ -13,4 +13,5 @@ permalink: /support/contact/
 
 **Office hours:** Monday – Friday, 9 am – 5 pm
 
-If you're reporting an outage, please check the top of this page first. Any known outage or planned maintenance is posted there.
+If you're reporting an outage, please check the top of this page.
+Any known outage or planned maintenance is posted as a banner there.

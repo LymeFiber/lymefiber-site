@@ -6,13 +6,14 @@ permalink: /support/
 
 ## Pay your bill
 
-Use the [Billing Portal]({{billing_portal_url}}) to view and pay your bill.
+See [Your billing info](/about/billing/) to register, log in to the Billing Portal, set up automatic payments, or make a one-time payment.
 
 If you haven't received your login yet, or have any questions, call [{{tollfree_phone}}](tel:{{tollfree_phone}}) or email [{{support_email}}](mailto:{{support_email}}).
 
 ## Phone service settings
 
-Manage voicemail and calling features in the [Phone Portal]({{phone_portal_url}}). See the [Telephone User Guide](/documents/LymeFiber-Telephone-Service-User-Guide.pdf) for help.
+Manage voicemail and calling features in the [Phone Portal]({{phone_portal_url}}).
+See the [Telephone User Guide](/documents/LymeFiber-Telephone-Service-User-Guide.pdf) for help.
 
 ## Answers to common questions
 
