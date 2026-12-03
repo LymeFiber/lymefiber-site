@@ -206,11 +206,11 @@ The **Policies & Documents** page lists every PDF. It is built from the **Docume
 
 Editors need a free GitHub account (https://github.com/signup).
 
-1. A repository owner goes to https://github.com/LymeFiber/lymefiber-site, then **Settings → Collaborators → Add people**.
-2. Enter the new editor's GitHub username or email and send the invitation.
+1. A repository owner goes to https://github.com/LymeFiber/lymefiber-site/settings/access (or the repository page, then **Settings → Collaborators and teams**) and clicks **Add people**. Only repository admins and organization owners see **Settings**.
+2. Enter the new editor's GitHub username or email, choose the **Write** role, and send the invitation.
 3. The new editor accepts the invitation from their email or from GitHub. They can then log in to the editor.
 
-To remove an editor, go to the same **Collaborators** page and click **Remove** next to their name.
+To remove an editor, go to the same **Collaborators and teams** page and click **Remove** next to their name.
 
 ---
 
