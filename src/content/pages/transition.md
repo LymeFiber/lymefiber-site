@@ -52,7 +52,7 @@ Thank you for being a LymeFiber customer.
 
 **Will my phone voicemails remain available to me through the transition?** 
 
-No, because we are switching to a new voicemail system, your prior saved voicemails will not be accessible.However, you can download them and save them separately.  Take the following steps:
+No, because we are switching to a new voicemail system, your prior saved voicemails will not be accessible. However, you can download them and save them separately.  Take the following steps:
 
 1. **Sign in** to your CommPortal web portal [https://portal.gwi.net/](https://portal.gwi.net/) using your phone number and PIN/password.
 2. Select **Messages & Calls** from the left-hand menu (or the **Messages** section on the Home screen).
