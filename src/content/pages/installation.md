@@ -2,6 +2,7 @@
 title: Installation & Scheduling
 description: How LymeFiber installation works, what it costs, battery backup, and how to keep your phone number. Please read before subscribing.
 permalink: /connect/installation/
+labels_csv: ''
 ---
 
 Please review this information before subscribing and scheduling installation.
@@ -27,7 +28,7 @@ See [Exterior Connection](/connect/exterior/) for details.
 ![The Network Interface Device (NID): a small box mounted on the outside of the house](/images/nid.jpg)
 
 Installation includes mounting a small box called an NID (Network Interface Device) on the outside of your building, usually next to your existing utility connections.
-You choose where the connection comes inside; the technician runs a high-capacity data cable to a single location of your choice.
+You choose where the connection comes inside; the technician runs a high-capacity data cable from the NID to a single location of your choice.
 
 **Wi-Fi router:** Inside, the installer connects the NID to your Wi-Fi router (called an "ONT").
 The ONT also has Ethernet ports if you want to plug in your own networking equipment.
