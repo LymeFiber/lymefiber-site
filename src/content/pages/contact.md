@@ -16,5 +16,5 @@ labels_csv: ''
 
 **Office hours:** Monday – Friday, 9 am – 5 pm
 
-If you're reporting an outage, please check the top of this page.
-Any known outage or planned maintenance is posted as a banner there.
+If you're reporting an outage, please check the banner at the top of this page.
+Any known outages or planned maintenance are posted there.
