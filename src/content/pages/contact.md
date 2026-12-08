@@ -12,7 +12,7 @@ labels_csv: ''
 **Email:** [{{support_email}}](mailto:{{support_email}})  
 **Mail:** {{postal_address}}
 
-**Pay by phone:** Use either of the phone numbers to speak with a human about your bill.
+**Pay by phone:** Use either of the phone numbers above to speak with a human about your bill.
 
 **Office hours:** Monday – Friday, 9 am – 5 pm
 
