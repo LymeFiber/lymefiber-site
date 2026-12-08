@@ -20,7 +20,7 @@ Find your LymeFiber modem/router and carefully turn it around so you can see the
 
 ### Step 2
 
-Plug your phone cord into the grey port labeled **Phone 1**.
+Plug your phone cord into the grey port labeled **Phone 1**. _Note: Newer installations may have separate modem and router boxes. Plug your phone into the grey port on the modem._
 
 ![A phone cord plugged into the grey Phone 1 port](/images/router-phone-port.jpg)
 
@@ -39,7 +39,7 @@ If you've completed all three steps, your activation date has passed, and you're
 
 - You **can** keep your current number.
   Please **do not cancel** your current phone service; disconnecting your old line is handled for you when your number is transferred.
-- Complete and return the [Letter of Agency](</documents/LymeFiber-Phone-Letter-of-Agency-(LOA).pdf>).
+- Complete and return the [Letter of Agency](/documents/LymeFiber-Phone-Letter-of-Agency-\(LOA\).pdf).
   Your account with your old provider must be current and in good standing.
 - Transferring an existing number takes about 10 business days.
   A new number can be set up within 48 hours.
@@ -64,7 +64,6 @@ Wiring other jacks is billable, can affect call quality, and can cause outages i
 Check with your security company.
 
 **Spam calls.** Register your number with the [National Do Not Call Registry](https://www.donotcall.gov/).
-LymeFiber also works with [Nomorobo](https://www.nomorobo.com/); create an account on their website to enroll.
 
 **Clearer calls.** Copper phone lines pick up static from rain and damage from mice chewing wires.
 VoIP over fiber avoids both.
