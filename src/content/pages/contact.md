@@ -7,9 +7,9 @@ labels_csv: ''
 
 ## Talk to a person
 
-**Phone:** [{{support_phone}}](tel:{{support_phone}})
-**Toll free:** [{{tollfree_phone}}](tel:{{tollfree_phone}})
-**Email:** [{{support_email}}](mailto:{{support_email}})
+**Phone:** [{{support_phone}}](tel:{{support_phone}})  
+**Toll free:** [{{tollfree_phone}}](tel:{{tollfree_phone}})  
+**Email:** [{{support_email}}](mailto:{{support_email}})  
 **Mail:** {{postal_address}}
 
 **Pay by phone:** Use either of the phone numbers to speak with a human about your bill.
