@@ -2,6 +2,7 @@
 title: Contact Us
 description: How to reach LymeFiber customer service by phone, email or mail, and our office hours.
 permalink: /support/contact/
+labels_csv: ''
 ---
 
 ## Talk to a person
@@ -10,6 +11,8 @@ permalink: /support/contact/
 **Toll free:** [{{tollfree_phone}}](tel:{{tollfree_phone}})
 **Email:** [{{support_email}}](mailto:{{support_email}})
 **Mail:** {{postal_address}}
+
+**Pay by phone:** Use either of the phone numbers to speak with a human about your bill.
 
 **Office hours:** Monday – Friday, 9 am – 5 pm
 
