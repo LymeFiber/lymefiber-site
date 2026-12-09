@@ -1,31 +1,117 @@
-# Transition: moving test site to www.lymefiber.net
+# Transition: moving the test site to www.lymefiber.net
 
-How the DNS change works on launch day, and the exact steps to do it. Do this after the WCVT cutover, once managers have approved the test site at https://test.lymefiber.net. See also the "Launch day" checklist in `HANDOFF.md`.
+How the DNS change works, and the exact steps to do it. See also the "Launch day" checklist in `HANDOFF.md`.
 
 ## The plan in one paragraph
 
-DNS stays at **DreamHost**; it is not moving to Cloudflare. Cloudflare Pages can serve a subdomain such as `www` through a CNAME at another DNS provider, but it cannot serve the bare `lymefiber.net` unless Cloudflare runs the DNS. So:
+lymefiber.net's **DNS moves from DreamHost to Cloudflare**. The domain stays **registered** at DreamHost; only its nameservers change. (The earlier plan kept DNS at DreamHost, but DreamHost only allows a custom `www` CNAME if the domain is set to "DNS Only", which turns off its web hosting, so nothing would be left at DreamHost to redirect the bare `lymefiber.net`.) With DNS at Cloudflare:
 
-- **`www.lymefiber.net`** → CNAME to `lymefiber-site.pages.dev` (Cloudflare Pages) → the new site.
-- **`lymefiber.net`** → stays at DreamHost, which redirects it to `https://www.lymefiber.net`, **keeping the path**.
+- **`www.lymefiber.net`** is served by Cloudflare Pages: the new site.
+- **`lymefiber.net`** is redirected by a Cloudflare Redirect Rule to `https://www.lymefiber.net`, **keeping the path**.
+- **Email and everything else** stays where it is today. Its DNS records are copied to Cloudflare unchanged.
 
 An old link then travels like this:
 
 ```
 https://lymefiber.net/faq/
-  → (DreamHost redirect)   https://www.lymefiber.net/faq/
-  → (site's own redirect)  https://www.lymefiber.net/support/faq/
+  → (Cloudflare Redirect Rule)  https://www.lymefiber.net/faq/
+  → (site's own redirect)       https://www.lymefiber.net/support/faq/
 ```
 
 The second hop comes from `src/data/redirects.yaml`, applied by the site's middleware.
 
-## What does not change
+## Two phases
 
-- **Email:** MX, SPF, DKIM and DMARC records stay exactly as they are at DreamHost.
-- **`order.lymefiber.net` and `account.lymefiber.net`:** separate records; leave them alone.
-- **`test.lymefiber.net`:** keeps working until you choose to remove it (step 8).
+The work is split so that the risky part (moving DNS) happens with no visible change, well before launch:
 
-## Before the DNS change
+- **Phase 1: Move DNS to Cloudflare.** Do this a week or so **before** launch. Cloudflare gets an exact copy of today's records, so the WordPress site and email keep working as they are. Nameserver changes can take up to two days to reach everyone, so leave time.
+- **Phase 2: Launch day.** After the WCVT cutover, once managers have approved https://test.lymefiber.net. Point `www` at the new site and turn on the bare-domain redirect. These changes are in Cloudflare and take effect within minutes.
+
+DreamHost's dashboard menu names, and Cloudflare's, change from time to time, so the names below may differ slightly.
+
+---
+
+## Phase 1: Move DNS to Cloudflare
+
+### 1.1 Get the full list of records from DreamHost
+
+1. Log in at **https://panel.dreamhost.com**.
+2. Go to **Websites → Manage Websites → lymefiber.net → DNS** (or **Domains → DNS**).
+3. Save the whole list (screenshot or copy into a text file). This is the reference for checking Cloudflare's copy, and for rolling back.
+
+Public DNS showed these on 2026-12-08. **The DreamHost list is the authority**: there may be records that can't be seen from outside.
+
+| Name | Type | Value | Cloudflare proxy |
+|---|---|---|---|
+| `lymefiber.net` | A | `69.163.231.55` (WordPress) | DNS only (grey) |
+| `www` | A | `69.163.231.55` (WordPress) | DNS only (grey) |
+| `ftp` | A | `69.163.231.55` | DNS only (grey) |
+| `mail` | A | `64.90.62.162` | DNS only (grey) |
+| `webmail` | A | `69.163.136.138` | DNS only (grey) |
+| `lymefiber.net` | MX | `mx1.mailchannels.net`, `mx2.mailchannels.net`, priority 0 | — |
+| `lymefiber.net` | TXT | `v=spf1 mx include:netblocks.dreamhost.com include:relay.mailchannels.net include:amazonses.com -all` | — |
+| `_dmarc` | TXT | `v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc@8bbag26h.uriports.com; ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1` | — |
+| `dreamhost._domainkey` | TXT | DreamHost's DKIM key (long `v=DKIM1; k=rsa; …` value) | — |
+| `s1._domainkey` | CNAME | `s1.domainkey.u5732548.wl049.sendgrid.net` | DNS only (grey) |
+| `s2._domainkey` | CNAME | `s2.domainkey.u5732548.wl049.sendgrid.net` | DNS only (grey) |
+| `order` | CNAME | `checkout.gaiia.systems` | DNS only (grey) |
+| `account` | CNAME | `clientportal.gaiia.systems` | DNS only (grey) |
+| `test` | CNAME | `lymefiber-site.pages.dev` | Proxied (orange) |
+
+Notes:
+
+- The SPF record includes `amazonses.com`, and `s1`/`s2` point to SendGrid, so some other services send mail as `@lymefiber.net`. Those services may have more records (for example a SendGrid `em…` CNAME or Amazon SES `…_domainkey` CNAMEs). Copy every record on DreamHost's page, even ones you don't recognize.
+- **Every record except `test` must be DNS only (grey cloud).** In particular `order` and `account` point to Gaiia (hosted on Vercel), which issues its own certificates and breaks if Cloudflare proxies it. Proxying `lymefiber.net` and `www` in Phase 1 would also change how the WordPress site is served; leave them grey until Phase 2.
+- lymefiber.net has no DNSSEC (no DS record), so nothing needs turning off before the nameserver change.
+
+### 1.2 Add lymefiber.net to Cloudflare
+
+1. Go to **https://dash.cloudflare.com** and log in with your own account.
+2. On the account home page, click **Add a domain** (or **Onboard a domain**).
+3. Enter `lymefiber.net`, leave **Quick scan for DNS records** selected, and continue.
+4. Choose the **Free** plan.
+5. Cloudflare shows the records it found. **Check them against the DreamHost list from 1.1**, line by line:
+   - Add anything missing (DKIM records in particular are often missed by the scan).
+   - Delete anything that isn't on DreamHost's list.
+   - Set the proxy status as in the table above: everything **DNS only** (grey cloud) except `test`.
+6. Continue. Cloudflare shows **two nameservers** (names like `xxx.ns.cloudflare.com`). Write them down.
+
+### 1.3 Change the nameservers at DreamHost
+
+1. In **https://panel.dreamhost.com**, go to **Domains → Registrations** (or **Manage Domains**), find **lymefiber.net** and open its **nameservers** setting.
+2. Replace `ns1.dreamhost.com`, `ns2.dreamhost.com` and `ns3.dreamhost.com` with the two Cloudflare nameservers.
+3. Save.
+
+**Do not** change lymefiber.net's hosting at DreamHost (don't set it to DNS Only, Redirect, or anything else). The WordPress site keeps being served from DreamHost because Cloudflare's copy of the `lymefiber.net` and `www` records still points there. And if Phase 1 has to be undone, DreamHost's own DNS records are still intact.
+
+### 1.4 Wait, then check
+
+Cloudflare emails you when the domain is **Active** (usually within hours; up to two days). Then check from a terminal:
+
+```
+dig +short NS lymefiber.net          # the two Cloudflare nameservers
+dig +short MX lymefiber.net          # mx1/mx2.mailchannels.net
+dig +short TXT lymefiber.net         # the SPF record
+dig +short www.lymefiber.net         # 69.163.231.55 (still WordPress)
+dig +short order.lymefiber.net       # checkout.gaiia.systems…
+```
+
+And by hand:
+
+- https://lymefiber.net/ and https://www.lymefiber.net/ still show the WordPress site, with no certificate warning.
+- https://test.lymefiber.net/ still shows the new site.
+- https://order.lymefiber.net/ and https://account.lymefiber.net/ still work.
+- **Email:** send a message to and from a `@lymefiber.net` address and confirm both arrive. Check that webmail works.
+
+### Phase 1 rollback
+
+At DreamHost, set the nameservers back to `ns1.dreamhost.com`, `ns2.dreamhost.com` and `ns3.dreamhost.com`. DreamHost's records were never changed, so everything returns to how it was as the change spreads.
+
+---
+
+## Phase 2: Launch day
+
+### 2.1 Before switching
 
 1. **Update Site Settings** in the editor with WCVT's phone numbers, emails, portal and sign-up addresses.
 2. **Make www the site's own address** (a code change, then push). Change these to `https://www.lymefiber.net`:
@@ -37,73 +123,35 @@ The second hop comes from `src/data/redirects.yaml`, applied by the site's middl
 3. **Let search engines in:** in the Cloudflare Pages project, delete the `SITE_NOINDEX` variable (Settings → Variables), then redeploy (Deployments → ⋯ → Retry).
 4. **Back up WordPress** (files and database), in case you need to roll back.
 
-## Step 1: Attach www.lymefiber.net in Cloudflare (do this first)
+   `ssh wp_ztzbez@lymefiber.net` - password is in Bitwarden. The site's files are in `/home/wp_ztzbez/lymefiber.net/`.
 
-If DNS sends visitors to Cloudflare before Cloudflare knows the domain, they get a 522 error. So attach the domain in Cloudflare **before** changing DNS at DreamHost.
+### 2.2 Attach www.lymefiber.net to the Pages project
 
-1. Go to **https://dash.cloudflare.com** and log in with your own account.
-2. In the left sidebar, choose **Workers & Pages** (on newer dashboards it may be **Compute (Workers)**).
-3. Click the **`lymefiber-site`** project.
-4. Open the **Custom domains** tab. (`test.lymefiber.net` should already be listed there, which confirms you're in the right project.)
-5. Click **Set up a custom domain**.
-6. Enter `www.lymefiber.net` and click **Continue**.
-   - When asked how to set it up, choose **My DNS provider** (not "Cloudflare DNS"), because lymefiber.net's DNS stays at DreamHost.
-7. Cloudflare says to add a CNAME at your DNS provider: `www` → `lymefiber-site.pages.dev`. Click **Activate domain**.
-8. The domain shows as **Pending** (or "Verifying") until the DreamHost record changes in Step 2. That's expected.
+1. In **https://dash.cloudflare.com**, choose **Workers & Pages** in the left sidebar (on newer dashboards it may be **Compute (Workers)**).
+2. Click the **`lymefiber-site`** project and open the **Custom domains** tab. (`test.lymefiber.net` is already listed, which confirms you're in the right project.)
+3. Click **Set up a custom domain**, enter `www.lymefiber.net`, and click **Continue**.
+4. When asked how to set it up, choose **Cloudflare DNS** (lymefiber.net's DNS is now on Cloudflare).
+5. Cloudflare offers to replace the existing `www` record (today an A record to the WordPress server) with a CNAME to `lymefiber-site.pages.dev`. Accept, then **Activate domain**.
+6. Wait until `www.lymefiber.net` shows **Active**. This is usually a few minutes; Cloudflare issues the certificate itself.
 
-The direct link to this page has the form `https://dash.cloudflare.com/<account-id>/pages/view/lymefiber-site/domains`. Bookmark it once you've found it.
+This is the moment the switch happens: `www.lymefiber.net` now shows the new site.
 
-## Step 2: Point www at Cloudflare in DreamHost
+The direct link to this page has the form `https://dash.cloudflare.com/<account-id>/pages/view/lymefiber-site/domains`.
 
-This is the moment the switch actually happens.
+### 2.3 Redirect the bare lymefiber.net to www
 
-1. Log in at **https://panel.dreamhost.com**.
-2. Go to **Domains → DNS** (or **Manage Websites → lymefiber.net → DNS**).
-3. Find the `www` record. Today it is an **A** record pointing to `69.163.231.55` (the WordPress server).
-4. Replace it with a **CNAME**: name `www`, value `lymefiber-site.pages.dev`.
-5. If DreamHost won't let you edit `www` because its web hosting manages that record, do Step 3 (Option A) first and try again. If it still won't, ask DreamHost support to let `www` be a custom CNAME.
-6. Back in Cloudflare's **Custom domains** page, wait until `www.lymefiber.net` shows **Active**. Cloudflare issues the certificate itself; lymefiber.net has no CAA records, so nothing blocks it. Usually this takes minutes, sometimes up to an hour.
+1. In the Cloudflare dashboard, open the **lymefiber.net** domain, then **DNS → Records**.
+2. Edit the `lymefiber.net` A record (today `69.163.231.55`, the WordPress server): change its value to `192.0.2.1` and set it to **Proxied** (orange cloud). The address `192.0.2.1` is a placeholder that is never contacted: the redirect rule below answers every request first. The record only needs to exist and be proxied so that Cloudflare receives the traffic.
+3. Go to **Rules → Overview → Create rule → Redirect Rule** (or **Rules → Redirect Rules**). Use the **"Redirect from root to WWW"** template if offered; otherwise set:
+   - **Rule name:** `lymefiber.net to www`
+   - **If incoming requests match:** Custom filter expression, **Hostname** **equals** `lymefiber.net`
+   - **Then:** URL redirect, **Type:** Dynamic, **Expression:** `concat("https://www.lymefiber.net", http.request.uri.path)`
+   - **Status code:** 301
+   - **Preserve query string:** on
+4. Deploy the rule.
+5. Under **SSL/TLS → Edge Certificates**, turn on **Always Use HTTPS**.
 
-Visitors move to the new site as their cached DNS expires, usually within minutes to a few hours.
-
-## Step 3: Redirect the bare domain at DreamHost
-
-There are two ways to do this. Option A uses DreamHost's built-in Redirect. Option B keeps the current hosting and adds a rewrite rule. **Option B is the more predictable one** (it keeps the path for sure, keeps the certificate, and is easy to undo).
-
-DreamHost renames its panel menus from time to time, so the names below may differ slightly.
-
-### Option A: DreamHost's Redirect setting
-
-1. In **https://panel.dreamhost.com**, go to **Websites → Manage Websites**.
-2. Find **lymefiber.net** and click **Manage**.
-3. Find the option to change how the site is hosted (often under a ⋯ menu or "Modify") and choose **Redirect**.
-4. Set the destination to **`https://www.lymefiber.net`** and save.
-5. Under **SSL/TLS** for lymefiber.net, confirm the free **Let's Encrypt** certificate is still active. Without it, `https://lymefiber.net/...` shows a security warning before redirecting.
-
-Then check two things:
-
-- **Is the path kept?** It's not certain DreamHost's Redirect keeps the path. Test that `https://lymefiber.net/faq/` goes to `https://www.lymefiber.net/faq/`, not to the home page. If it drops the path, switch to Option B.
-- **Is `www` still the CNAME?** After switching to Redirect, DreamHost may try to redirect `www` too, which would loop. Open the DNS page and confirm `www` is still a CNAME to `lymefiber-site.pages.dev`.
-
-Switching to Redirect takes lymefiber.net off WordPress hosting, so make sure the WordPress backup is done first.
-
-### Option B: Keep the hosting and add an .htaccess rule
-
-Once `www` is a CNAME to Cloudflare, the DreamHost web server only receives traffic for the bare `lymefiber.net`. Leave the hosting as it is, and put these lines at the **top** of the `.htaccess` file in the site's folder (usually `~/lymefiber.net/`), using SFTP or SSH as the site's DreamHost user:
-
-`ssh wp_ztzbez@lymefiber.net` - password is in Bitwarden
-
-Edit `/home/wp_ztzbez/lymefiber.net/.htaccess`
-
-```apache
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^lymefiber\.net$ [NC]
-RewriteRule ^(.*)$ https://www.lymefiber.net/$1 [R=301,L]
-```
-
-This keeps the path, keeps the existing Let's Encrypt certificate, and leaves WordPress in place. To undo it, delete those three lines.
-
-## Step 4: Check everything
+### 2.4 Check everything
 
 In a terminal:
 
@@ -121,22 +169,27 @@ In a browser:
 - `https://lymefiber.net/faq/` ends up at `https://www.lymefiber.net/support/faq/`.
 - The editor login works at `https://www.lymefiber.net/admin/`.
 - The Traffic report (`/admin/traffic/`) shows hits for `www.lymefiber.net`.
+- `https://order.lymefiber.net/` and `https://account.lymefiber.net/` still work.
 
 Email:
 
 - Send a message to and from a `@lymefiber.net` address and confirm both arrive.
 
+### Phase 2 rollback
+
+All in the Cloudflare dashboard; it takes effect within minutes:
+
+1. Pages project → Custom domains: remove `www.lymefiber.net`.
+2. DNS → Records: set `www` back to an **A** record `69.163.231.55`, **DNS only**. Set `lymefiber.net` back to `69.163.231.55`, **DNS only**.
+3. Rules: turn off the `lymefiber.net to www` redirect rule.
+
+The WordPress site returns, as long as its hosting at DreamHost was left alone.
+
+---
+
 ## Afterward
 
 - Update the editor address in `EDITING.md` and the GitHub OAuth App's Homepage URL to `https://www.lymefiber.net`.
-- Optional: remove `test.lymefiber.net` from Cloudflare's Custom domains and delete its CNAME at DreamHost.
-- Keep the WordPress hosting (or at least its backup) until the new site has run cleanly for a while.
-
-## Rolling back
-
-If something goes wrong:
-
-1. At DreamHost, change `www` back to an **A** record pointing to `69.163.231.55`.
-2. Remove the bare-domain redirect: delete the `.htaccess` lines (Option B), or set lymefiber.net's hosting back to its previous type (Option A, which may require restoring WordPress from the backup).
-
-The WordPress site returns as DNS caches expire.
+- Optional: remove `test.lymefiber.net` from the Pages project's Custom domains and delete its DNS record in Cloudflare.
+- Once the new site has run cleanly for a while (and the WordPress backup is safe), set lymefiber.net to **DNS Only** at DreamHost, or otherwise end its web hosting. That doesn't affect anything, since DreamHost's DNS is no longer used. Keep the DreamHost **email** and the **domain registration**.
+- If DreamHost ever changes a mail record (for example a new DKIM key), the change has to be made by hand in Cloudflare, since DreamHost no longer manages the DNS.
