@@ -33,48 +33,44 @@ DreamHost's dashboard menu names, and Cloudflare's, change from time to time, so
 
 ## Phase 1: Move DNS to Cloudflare
 
-### 1.1 Get the full list of records from DreamHost
+### 1.1 The zone file: every record, ready to import
 
-1. Log in at **https://panel.dreamhost.com**.
-2. Go to **Websites → Manage Websites → lymefiber.net → DNS** (or **Domains → DNS**).
-3. Save the whole list (screenshot or copy into a text file). This is the reference for checking Cloudflare's copy, and for rolling back.
+`dns/lymefiber.net.zone` holds all 62 of lymefiber.net's DNS records in standard BIND format. They were copied from DreamHost's DNS page on 2026-12-08, and every value was checked against DreamHost's nameserver on 2026-12-10. The file is kept locally and is **not in git** (the repository is public).
 
-Public DNS showed these on 2026-12-08. **The DreamHost list is the authority**: there may be records that can't be seen from outside.
+What's in it, in summary:
 
-| Name | Type | Value | Cloudflare proxy |
-|---|---|---|---|
-| `lymefiber.net` | A | `69.163.231.55` (WordPress) | DNS only (grey) |
-| `www` | A | `69.163.231.55` (WordPress) | DNS only (grey) |
-| `ftp` | A | `69.163.231.55` | DNS only (grey) |
-| `mail` | A | `64.90.62.162` | DNS only (grey) |
-| `webmail` | A | `69.163.136.138` | DNS only (grey) |
-| `lymefiber.net` | MX | `mx1.mailchannels.net`, `mx2.mailchannels.net`, priority 0 | — |
-| `lymefiber.net` | TXT | `v=spf1 mx include:netblocks.dreamhost.com include:relay.mailchannels.net include:amazonses.com -all` | — |
-| `_dmarc` | TXT | `v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc@8bbag26h.uriports.com; ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1` | — |
-| `dreamhost._domainkey` | TXT | DreamHost's DKIM key (long `v=DKIM1; k=rsa; …` value) | — |
-| `s1._domainkey` | CNAME | `s1.domainkey.u5732548.wl049.sendgrid.net` | DNS only (grey) |
-| `s2._domainkey` | CNAME | `s2.domainkey.u5732548.wl049.sendgrid.net` | DNS only (grey) |
-| `order` | CNAME | `checkout.gaiia.systems` | DNS only (grey) |
-| `account` | CNAME | `clientportal.gaiia.systems` | DNS only (grey) |
-| `test` | CNAME | `lymefiber-site.pages.dev` | Proxied (orange) |
+- **Web:** `lymefiber.net` and `www` (the WordPress server, `69.163.231.55`, until launch day), `test` (the new site), and DreamHost's `ftp`, `ssh`, `mysql`, `myaccount` and `mailboxes` names.
+- **Email (DreamHost, through MailChannels):** MX, SPF, DMARC and DreamHost DKIM for both `lymefiber.net` and the **`notices.lymefiber.net`** mail domain, plus `mail`, `webmail` and the `autoconfig`/`_autodiscover` records mail programs use for setup.
+- **Other services that send mail as lymefiber.net:** three Amazon SES DKIM records and `_amazonses`; three SendGrid accounts (`s1`/`s2`, `sg`/`sg2`, the `em…` and `url…` names, and the `notices` ones); Twilio verification.
+- **Gaiia and WCVT:** `order`, `account`, `order-sandbox`, `account-sandbox`, and `order-wcvt` (CrowdFiber).
 
-Notes:
+Left out on purpose:
 
-- The SPF record includes `amazonses.com`, and `s1`/`s2` point to SendGrid, so some other services send mail as `@lymefiber.net`. Those services may have more records (for example a SendGrid `em…` CNAME or Amazon SES `…_domainkey` CNAMEs). Copy every record on DreamHost's page, even ones you don't recognize.
-- **Every record except `test` must be DNS only (grey cloud).** In particular `order` and `account` point to Gaiia (hosted on Vercel), which issues its own certificates and breaks if Cloudflare proxies it. Proxying `lymefiber.net` and `www` in Phase 1 would also change how the WordPress site is served; leave them grey until Phase 2.
-- lymefiber.net has no DNSSEC (no DS record), so nothing needs turning off before the nameserver change.
+- DreamHost's **NS** records: Cloudflare uses its own nameservers.
+- **`_dmarc.notices.lymefiber.net.lymefiber.net`**: a typo at DreamHost that doubled the domain. It does nothing; `_dmarc.notices` (included) is the real one.
 
-### 1.2 Add lymefiber.net to Cloudflare
+**Proxy status is already set in the file:** every A and CNAME record is marked **DNS only** (grey cloud), except `test`, which is proxied (orange). This matters:
+
+- `order`, `account` and the sandboxes point to Gaiia (hosted on Vercel), which issues its own certificates and breaks if Cloudflare proxies it.
+- The mail, `ssh`, `ftp` and `mysql` names must reach DreamHost's servers directly; Cloudflare's proxy only carries web traffic.
+- Proxying `lymefiber.net` and `www` in Phase 1 would change how the WordPress site is served; they stay grey until Phase 2.
+
+lymefiber.net has no DNSSEC (no DS record), so nothing needs turning off before the nameserver change.
+
+**If DreamHost's records change before Phase 1** (for example a new DKIM key, or a service added), update the zone file to match. To rebuild it from scratch, copy the records from DreamHost's panel (**Websites → Manage Websites → lymefiber.net → DNS**). Each line must give the full name with a trailing dot, quote TXT values (split into 255-character pieces), and end CNAME, MX and SRV targets with a dot.
+
+### 1.2 Add lymefiber.net to Cloudflare and import the zone file
 
 1. Go to **https://dash.cloudflare.com** and log in with your own account.
 2. On the account home page, click **Add a domain** (or **Onboard a domain**).
-3. Enter `lymefiber.net`, leave **Quick scan for DNS records** selected, and continue.
+3. Enter `lymefiber.net`. For how to bring in the DNS records, choose **Upload a DNS zone file** if offered, and pick `dns/lymefiber.net.zone`. (If that choice isn't offered, choose **Manually enter DNS records**, carry on through the plan choice, then import from the domain's **DNS → Records → Import and Export → Import**.) Don't use the quick scan: it misses records and may proxy some of them.
 4. Choose the **Free** plan.
-5. Cloudflare shows the records it found. **Check them against the DreamHost list from 1.1**, line by line:
-   - Add anything missing (DKIM records in particular are often missed by the scan).
-   - Delete anything that isn't on DreamHost's list.
-   - Set the proxy status as in the table above: everything **DNS only** (grey cloud) except `test`.
-6. Continue. Cloudflare shows **two nameservers** (names like `xxx.ns.cloudflare.com`). Write them down.
+5. If the import page asks whether to **proxy imported records**, leave it **off**. The file sets each record's proxy status itself.
+6. Check the result on **DNS → Records**:
+   - There should be **62 records**.
+   - Every record shows **DNS only** (grey cloud) except `test`.
+   - Delete anything Cloudflare added that isn't in the zone file. **There must be no records pointing anywhere new.**
+7. Cloudflare shows **two nameservers** (names like `xxx.ns.cloudflare.com`). Write them down.
 
 ### 1.3 Change the nameservers at DreamHost
 
@@ -94,6 +90,7 @@ dig +short MX lymefiber.net          # mx1/mx2.mailchannels.net
 dig +short TXT lymefiber.net         # the SPF record
 dig +short www.lymefiber.net         # 69.163.231.55 (still WordPress)
 dig +short order.lymefiber.net       # checkout.gaiia.systems…
+dig +short MX notices.lymefiber.net  # mx1/mx2.mailchannels.net
 ```
 
 And by hand:
@@ -101,7 +98,7 @@ And by hand:
 - https://lymefiber.net/ and https://www.lymefiber.net/ still show the WordPress site, with no certificate warning.
 - https://test.lymefiber.net/ still shows the new site.
 - https://order.lymefiber.net/ and https://account.lymefiber.net/ still work.
-- **Email:** send a message to and from a `@lymefiber.net` address and confirm both arrive. Check that webmail works.
+- **Email:** send a message to and from a `@lymefiber.net` address and confirm both arrive. Check that webmail works, and that mail from the services that send as lymefiber.net (through SendGrid and Amazon SES) still arrives without landing in spam.
 
 ### Phase 1 rollback
 
@@ -123,7 +120,7 @@ At DreamHost, set the nameservers back to `ns1.dreamhost.com`, `ns2.dreamhost.co
 3. **Let search engines in:** in the Cloudflare Pages project, delete the `SITE_NOINDEX` variable (Settings → Variables), then redeploy (Deployments → ⋯ → Retry).
 4. **Back up WordPress** (files and database), in case you need to roll back.
 
-   `ssh wp_ztzbez@lymefiber.net` - password is in Bitwarden. The site's files are in `/home/wp_ztzbez/lymefiber.net/`.
+   Log in with `ssh` as the site's DreamHost user (the username and password are in Bitwarden). The site's files are in `~/lymefiber.net/`.
 
 ### 2.2 Attach www.lymefiber.net to the Pages project
 
