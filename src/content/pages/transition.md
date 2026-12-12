@@ -5,23 +5,17 @@ permalink: /about/transition/
 labels_csv: ''
 ---
 
-On 16 December 2026 at 10am, LymeFiber will change to WCVT to handle your support, repairs, and billing. See the [Answers!](#answers) section below for more information.
-
-Your price, speed, and phone number stay the same.
-As the transition date gets closer, this page will have more specific information.
+On 16 December 2026 at 10am, LymeFiber will change to using a new network operator to handle support, repairs, and billing for our subscribers. See the [Answers!](#answers) section below for specific information about the transition day.
 
 ## What is not changing
 
 - Your pricing and internet speeds will stay the same.
 - If you have LymeFiber phone service, your phone number will stay the same.
-- The network stays owned and governed by the same local residents who built it.
-  See [About LymeFiber](/about/).
+- The network stays owned and governed by the same local residents who built it. See [About LymeFiber](/about/).
 
 ## What is changing
 
-LymeFiber has always used an outside partner for day-to-day operations: maintaining the network, answering questions, and handling billing.
-That partner is changing to [Waitsfield and Champlain Valley Telecom](https://www.wcvt.com/) (WCVT).
-In practical terms:
+LymeFiber has always used an outside partner for day-to-day operations: maintaining the network, answering questions, and handling billing. That partner is changing to [Waitsfield and Champlain Valley Telecom](https://www.wcvt.com/) (WCVT). In practical terms:
 
 - The team you call for customer service and technical support will be WCVT staff.
 - The technicians who come to your home for installations and repairs will be from WCVT.
@@ -37,11 +31,9 @@ Expect to:
 
 - **Re-enter your payment information** in the new billing system.
   See [Your billing info](/about/billing/).
-- **Save any voicemails you want to keep**, if you have phone service.
-- **Expect a brief outage** at the moment of the switchover, sometime in December, planned for minimal disruption and not around the holidays.
-  You'll get notice as early as possible, and a second notice on the day.
-- **Allow extra time for new installations.** New installations may be paused for a month or two.
-  Please keep signing up, but know that new requests may not be acted on immediately.
+- **Save any voicemails you want to keep**, if you have phone service (see steps below).
+- **Expect a brief outage** at the moment of the switchover, now planned for 10am on 16 December. We aim for minimal disruption. You'll get notice as early as possible, and a second notice on the day.
+- **Allow extra time for new installations.** New installations may be paused until the transition is complete. Please keep signing up, but know that new requests may not be acted on immediately.
 
 ## Questions?
 
