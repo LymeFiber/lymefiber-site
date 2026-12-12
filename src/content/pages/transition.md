@@ -51,7 +51,7 @@ No. We are switching to a new voicemail system, so your prior saved voicemails w
 2. Select **Messages & Calls** from the top of the Home screen. You will see a list of your saved voicemails.
 3. For each message, click **Actions** and choose **Forward as Email**.
 4. Enter your email address in the **To:** field, then click **Send**
-5. You can delete the voicemails if you like. They will be deleted after the transition.
+5. You may delete the voicemails if you like. They will be deleted after the transition.
 
 **Q: I plan to be working at Wednesday morning between 10am and 11am. Should I anticipate service being out?**
 
