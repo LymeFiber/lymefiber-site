@@ -45,13 +45,13 @@ Thank you for being a LymeFiber customer.
 
 **Q: Will my phone voicemails remain available to me after the transition?** 
 
-No, because we are switching to a new voicemail system, your prior saved voicemails will not be accessible. However, you can email them to yourself.  Take the following steps:
+No. We are switching to a new voicemail system, so your prior saved voicemails will not be accessible. However, you can email them to yourself before the transition. Follow these steps:
 
 1. **Sign in** to your CommPortal web portal [https://portal.gwi.net/](https://portal.gwi.net/) using your phone number and password. Contact LymeFiber Support at {{support_phone}} if you need help recovering your password.
 2. Select **Messages & Calls** from the top of the Home screen. You will see a list of your saved voicemails.
 3. For each message, click **Actions** and choose **Forward as Email**.
 4. Enter your email address in the **To:** field, then click **Send**
-5. You can delete the messages if you like. They will be deleted after the transition.
+5. You can delete the voicemails if you like. They will be deleted after the transition.
 
 **Q: I plan to be working at Wednesday morning between 10am and 11am. Should I anticipate service being out?**
 
@@ -63,9 +63,9 @@ If your work requires network access, perhaps you could find an alternate locati
 
 **Q: Couldn't you do this at midnight so it will not affect anyone?**
 
-Although it would be less intrusive to schedule this work in the wee hours, this new system requires connections from multiple vendors, and as explained below, coordination between a few teams. 
+Although it would be less intrusive to schedule this work in the wee hours, bringing this new system on-line requires connections from multiple vendors, and as explained below, coordination between a few teams. 
 
-Given that any customer’s outage would be quite short, we felt that making the change in daylight hours would allow for fully-staffed teams from all our vendors available to fix anything that runs awry.
+Given that any customer’s outage would be quite short, we felt that making the change in daylight hours would allow for fully-staffed teams from all our vendors available to fix anything that goes awry.
 
 Here's the information we posted in the announcement:
 
