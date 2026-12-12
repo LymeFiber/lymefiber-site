@@ -115,8 +115,11 @@ At DreamHost, set the nameservers back to `ns1.dreamhost.com`, `ns2.dreamhost.co
    - `site` in `astro.config.mjs`
    - the fallback address in `src/layouts/BaseLayout.astro`
    - `site_url` in `public/admin/config.yml`
+   - the `Sitemap:` line in `public/robots.txt`
 
-   This fixes the sitemap, canonical links and social-sharing previews.
+   **Done on the `transition` branch**: merge it to `main` on launch day instead of editing these by hand.
+
+   This fixes the sitemap, robots.txt, canonical links and social-sharing previews.
 3. **Let search engines in:** in the Cloudflare Pages project, delete the `SITE_NOINDEX` variable (Settings → Variables), then redeploy (Deployments → ⋯ → Retry).
 4. **Back up WordPress** (files and database), in case you need to roll back.
 

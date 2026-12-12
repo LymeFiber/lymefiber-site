@@ -30,13 +30,13 @@ describe('built site', () => {
   });
   test('sitemap lists pages and skips 404', () => {
     const sm = read('dist/sitemap-0.xml');
-    expect(sm).toContain('<loc>https://lymefiber.net/</loc>');
-    expect(sm).toContain('https://lymefiber.net/documents/');
+    expect(sm).toContain('<loc>https://www.lymefiber.net/</loc>');
+    expect(sm).toContain('https://www.lymefiber.net/documents/');
     expect(sm).not.toContain('404');
   });
   test('robots.txt points at the sitemap and hides /admin/', () => {
     const r = read('dist/robots.txt');
-    expect(r).toContain('Sitemap: https://lymefiber.net/sitemap-index.xml');
+    expect(r).toContain('Sitemap: https://www.lymefiber.net/sitemap-index.xml');
     expect(r).toContain('Disallow: /admin/');
   });
   test('no unreplaced tokens in output', () => {

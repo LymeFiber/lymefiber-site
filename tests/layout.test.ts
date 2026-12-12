@@ -60,8 +60,8 @@ describe('<BaseLayout>', () => {
     const html = await render();
     expect(html).toContain('<title>FAQ | LymeFiber</title>');
     expect(html).toContain('<meta name="description" content="Questions"');
-    expect(html).toContain('<link rel="canonical" href="https://lymefiber.net/support/faq/"');
-    expect(html).toContain('property="og:image" content="https://lymefiber.net/og-image.png"');
+    expect(html).toContain('<link rel="canonical" href="https://www.lymefiber.net/support/faq/"');
+    expect(html).toContain('property="og:image" content="https://www.lymefiber.net/og-image.png"');
   });
   test('notice banner comes right after the skip link', async () => {
     const html = await render({ notice: { enabled: true, level: 'outage', message: 'Down' } });
