@@ -50,7 +50,7 @@ Thank you for being a LymeFiber customer.
 
 ## Answers!
 
-**Will my phone voicemails remain available to me through the transition?** 
+**Q: Will my phone voicemails remain available to me through the transition?** 
 
 No, because we are switching to a new voicemail system, your prior saved voicemails will not be accessible. However, you can download them and save them separately.  Take the following steps:
 
@@ -60,4 +60,21 @@ No, because we are switching to a new voicemail system, your prior saved voicema
 4. Locate the voicemail you want to download and click the **Play** arrow icon next to the caller's number.
 5. In the pop-up audio player window that appears, click the **Save** (or **Download**) button to save the voicemail to your computer as an `.wav` file.
 
-I plan to be working at that time on Wednesday. Should I anticipate service being out?
+**Q: I plan to be working at Wednesday morning between 10am and 11am. Should I anticipate service being out?**
+
+Yes - the transition will start at 10am on Wednesday, 16 December. Although we expect any individual customer’s outage to last less than 10 minutes, we may need the entire 10am to 11am hour for the necessary work.
+
+There will be an “all clear” message sent to all customers when the new network has been fully tested to be operational.
+
+If your work requires network access, perhaps you could find an alternate location for your work. We apologize for this inconvenience.
+
+**Q: Couldn't you do this at midnight so it will not affect anyone?**
+
+It would be less intrusive to schedule this work in the wee hours. However, this new system requires connections from multiple vendors, and as explained below, coordination between a few teams. 
+
+Given that any customer’s outage would be quite short, we felt that making the change in daylight hours would have fully-staffed teams from all our vendors available to fix anything that runs awry.
+
+Here's the information we posted in the announcement:
+
+>
+> To complete the migration, technicians will be physically moving fiber jumpers and network connections at multiple locations throughout the LymeFiber network. This work requires coordination among several field and network teams and must be performed when the full technical staff is available to quickly identify and resolve any issues that may arise. Performing the transition during the day allows us to have the right personnel and resources in place to complete the cutover safely, efficiently, and with the least overall disruption.  We appreciate your understanding as we complete this important upgrade.
