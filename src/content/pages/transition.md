@@ -50,15 +50,14 @@ Thank you for being a LymeFiber customer.
 
 ## Answers!
 
-**Q: Will my phone voicemails remain available to me through the transition?** 
+**Q: Will my phone voicemails remain available to me after the transition?** 
 
-No, because we are switching to a new voicemail system, your prior saved voicemails will not be accessible. However, you can download them and save them separately.  Take the following steps:
+No, because we are switching to a new voicemail system, your prior saved voicemails will not be accessible. However, you can email them to yourself.  Take the following steps:
 
 1. **Sign in** to your CommPortal web portal [https://portal.gwi.net/](https://portal.gwi.net/) using your phone number and PIN/password.
-2. Select **Messages & Calls** from the left-hand menu (or the **Messages** section on the Home screen).
-3. Click the **Voicemails** subtab to view your messages.
-4. Locate the voicemail you want to download and click the **Play** arrow icon next to the caller's number.
-5. In the pop-up audio player window that appears, click the **Save** (or **Download**) button to save the voicemail to your computer as an `.wav` file.
+2. Select **Messages & Calls** from the top of the Home screen. You will see a list of your saved voicemails.
+3. For each message, click **Actions** and choose **Forward as Email**.
+4. Enter your email address in the **To:** field, then click **Send**
 
 **Q: I plan to be working at Wednesday morning between 10am and 11am. Should I anticipate service being out?**
 
