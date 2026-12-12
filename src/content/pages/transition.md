@@ -59,3 +59,5 @@ No, because we are switching to a new voicemail system, your prior saved voicema
 3. Click the **Voicemails** subtab to view your messages.
 4. Locate the voicemail you want to download and click the **Play** arrow icon next to the caller's number.
 5. In the pop-up audio player window that appears, click the **Save** (or **Download**) button to save the voicemail to your computer as an `.wav` file.
+
+I plan to be working at that time on Wednesday. Should I anticipate service being out?
