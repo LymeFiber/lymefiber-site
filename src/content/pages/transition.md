@@ -5,7 +5,9 @@ permalink: /about/transition/
 labels_csv: ''
 ---
 
-Starting in December 2026, WCVT will handle your support, repairs, and billing.
+On 16 December 2026 at 10am, LymeFiber will change to WCVT to handle your support, repairs, and billing. See the [Answers!](#answers) section below for more information.
+
+
 Your price, speed, and phone number stay the same.
 As the transition date gets closer, this page will have more specific information.
 
