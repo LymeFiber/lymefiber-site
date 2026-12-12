@@ -5,9 +5,9 @@ permalink: /support/faq/
 labels_csv: ''
 ---
 
-## Transition Questions: 
+## What about the Transition? 
 
-We have an entire page of questions on the [2026 Transition](about/transition#answers) page.
+We have an entire page of questions on the [2026 Transition](about/transition/) page.
 
 ## Can I get LymeFiber at my address?
 
