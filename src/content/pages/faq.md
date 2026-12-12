@@ -5,6 +5,10 @@ permalink: /support/faq/
 labels_csv: ''
 ---
 
+## Transition Questions: 
+
+We have an entire page of questions on the [2026 Transition](about/transition#answers) page.
+
 ## Can I get LymeFiber at my address?
 
 LymeFiber serves homes, businesses and public organizations in Lyme, and parts of Orford and Hanover. [Check your address and sign up]({{signup_url}}), or see the roads served in [Orford & Hanover](/about/expansion/).
