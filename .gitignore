@@ -27,5 +27,3 @@ functions/_lib/rules.generated.js
 # local Cloudflare dev state (wrangler pages dev)
 .wrangler/
 
-# DNS zone file for lymefiber.net: kept locally, not published (see TRANSITION.md)
-dns/

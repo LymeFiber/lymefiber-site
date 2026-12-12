@@ -35,7 +35,7 @@ DreamHost's dashboard menu names, and Cloudflare's, change from time to time, so
 
 ### 1.1 The zone file: every record, ready to import
 
-`dns/lymefiber.net.zone` holds all 62 of lymefiber.net's DNS records in standard BIND format. They were copied from DreamHost's DNS page on 2026-12-08, and every value was checked against DreamHost's nameserver on 2026-12-10. The file is kept locally and is **not in git** (the repository is public).
+`dns/lymefiber.net.zone` holds all 62 of lymefiber.net's DNS records in standard BIND format. They were copied from DreamHost's DNS page on 2026-12-08, and every value was checked against DreamHost's nameserver on 2026-12-10. It is in git along with DreamHost's original export (`dns/Dreamhost DNS names.txt` and `.xlsx`); DNS records are public, so nothing here is secret. `dns/compare-dns.sh` checks that two nameservers (for example Cloudflare's and DreamHost's) give the same answers for every record in the file.
 
 What's in it, in summary:
 

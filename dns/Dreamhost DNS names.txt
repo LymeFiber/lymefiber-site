@@ -1,0 +1,67 @@
+	2rn2hjyqhluifatdt63a446ghq5v253t._domainkey	300 IN	CNAME	2rn2hjyqhluifatdt63a446ghq5v253t.dkim.amazonses.com					
+	52776566.notices	300 IN	CNAME	sendgrid.net					
+	5732548	300 IN	CNAME	sendgrid.net					
+	7wj75rx5ehatd44qy3ffno7lafrplrzh._domainkey	300 IN	CNAME	7wj75rx5ehatd44qy3ffno7lafrplrzh.dkim.amazonses.com					
+	account	300 IN	CNAME	clientportal.gaiia.systems					
+	account-sandbox	300 IN	CNAME	clientportal.gaiia.systems					
+	cmmeug7wdvgj7yh6tzcn3sl6knj76pfe._domainkey	300 IN	CNAME	cmmeug7wdvgj7yh6tzcn3sl6knj76pfe.dkim.amazonses.com					
+	em2063	300 IN	CNAME	u930417.wl168.sendgrid.net					
+	em7387	300 IN	CNAME	u930417.wl168.sendgrid.net					
+	em7906.notices	300 IN	CNAME	u52776566.wl067.sendgrid.net					
+	order	300 IN	CNAME	checkout.gaiia.systems					
+	order-sandbox	300 IN	CNAME	checkout.gaiia.systems					
+	order-wcvt	300 IN	CNAME	waitsfield.crowdfiber.com					
+	s1._domainkey	300 IN	CNAME	s1.domainkey.u5732548.wl049.sendgrid.net					
+	s1._domainkey.notices	300 IN	CNAME	s1.domainkey.u52776566.wl067.sendgrid.net					
+	s2._domainkey	300 IN	CNAME	s2.domainkey.u5732548.wl049.sendgrid.net					
+	s2._domainkey.notices	300 IN	CNAME	s2.domainkey.u52776566.wl067.sendgrid.net					
+	sg._domainkey	300 IN	CNAME	sg.domainkey.u930417.wl168.sendgrid.net					
+	sg2._domainkey	300 IN	CNAME	sg2.domainkey.u930417.wl168.sendgrid.net					
+	test	300 IN	CNAME	lymefiber-site.pages.dev					
+	url2569.notices	300 IN	CNAME	sendgrid.net					
+	url9064	300 IN	CNAME	sendgrid.net					
+	@	300 IN	TXT	v=spf1	mx	include:netblocks.dreamhost.com	include:relay.mailchannels.net	include:amazonses.com	-all
+	_amazonses	300 IN	TXT	pS+tzSsctZh4IzjIEmaEDnpu2nJP9C6/HEcrdGgRYvo=					
+	_dmarc	300 IN	TXT	v=DMARC1;	p=quarantine;	sp=reject;	rua=mailto:dmarc@8bbag26h.uriports.com;	ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1	
+	_dmarc.notices	300 IN	TXT	v=DMARC1;	p=quarantine;	sp=reject;	rua=mailto:dmarc@8bbag26h.uriports.com,	mailto:dmarc_agg@vali.email;	ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1
+	_dmarc.notices.lymefiber.net	300 IN	TXT	v=DMARC1;	p=quarantine;	sp=reject;	rua=mailto:dmarc@8bbag26h.uriports.com,	mailto:dmarc_agg@vali.email;	ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1
+	_twilio	300 IN	TXT	twilio-domain-verification=f94a23e31e03474ce910c91b7e885f82					
+	_twilio.notices	300 IN	TXT	twilio-domain-verification=f94a23e31e03474ce910c91b7e885f82					
+	;; Dreamhost Names						
+	@	300 IN	A	69.163.231.55					
+	ftp	300 IN	A	69.163.231.55					
+	ftp.myaccount	300 IN	A	64.90.55.59					
+	mail	300 IN	A	64.90.62.162					
+	mail.notices	300 IN	A	64.90.62.162					
+	mailboxes	300 IN	A	69.163.136.97					
+	mailboxes.notices	300 IN	A	69.163.136.97					
+	myaccount	300 IN	A	64.90.55.59					
+	mysql	300 IN	A	64.90.63.42					
+	mysqled7	300 IN	A	64.90.63.42					
+	ssh	300 IN	A	69.163.231.55					
+	ssh.myaccount	300 IN	A	64.90.55.59					
+	webmail	300 IN	A	69.163.136.138					
+	webmail.notices	300 IN	A	69.163.136.138					
+	www	300 IN	A	69.163.231.55					
+	www.mailboxes	300 IN	A	69.163.136.97					
+	www.mailboxes.notices	300 IN	A	69.163.136.97					
+	www.myaccount	300 IN	A	64.90.55.59					
+	www.webmail	300 IN	A	69.163.136.138					
+	www.webmail.notices	300 IN	A	69.163.136.138					
+	@	300 IN	MX	0	mx1.mailchannels.net.				
+	@	300 IN	MX	0	mx2.mailchannels.net.				
+	mail	300 IN	MX	0	mx2.mailchannels.net.				
+	mail	300 IN	MX	0	mx1.mailchannels.net.				
+	mail.notices	300 IN	MX	0	mx2.mailchannels.net.				
+	mail.notices	300 IN	MX	0	mx1.mailchannels.net.				
+	notices	300 IN	MX	0	mx1.mailchannels.net.				
+	notices	300 IN	MX	0	mx2.mailchannels.net.				
+	autoconfig	300 IN	CNAME	autoconfig.dreamhost.com					
+	autoconfig.notices	300 IN	CNAME	autoconfig.dreamhost.com					
+	dreamhost._domainkey	300 IN	TXT	v=DKIM1;	k=rsa;	h=sha256;	p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyuteVF7+lzFNDe5i5WJVOq0E/FuId23KwU5yH1z/2RulYp5G7ECC1C0p/mHV1Onx13M3xPsj3+G2FgrNsMvgKy1qdY74/hASztZW7BsWuS4ug8P7pPKDRog680F0BH+Fe3t5jaYXqhpUX/YvGcrFf06ElOx89Shx66ZeAi6kMtQwy056fl94INVMvQqk+SPyvPZyf0b/zMU3aOW0xkXEnVoAuAhg5WF8r6EN1VE+SPNUuK6OR+fb4a+E/aK1O2T49dv1qDG2u7Oaws2x1WA1ND+tFQhBHoN/4h4WQCjScJqtSCF1vXvKUiMhmTk+uxLQKUJX8e8MLLhzu8qtgyH0+wIDAQAB		
+	dreamhost._domainkey.notices	300 IN	TXT	v=DKIM1;	k=rsa;	h=sha256;	p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvT6/o3KqSMjc0VBNH/aspKJTQpwxi/LKPpyEcVw1Sgc3qAIQF6x49YUtAGkIXu4s+hdAvOtDm7EG0+FJeQGVXxxLfVYBE77VihOrJSZCGaER3btFnQ+/6h7ihe1h6yoa8Y9BoJRdFamrJa8j8REAKzpbHZUZB87qoXXCB4Z+/1+N4Pn06Lwh03gd6eRTDERCyqw3n8UCj08haoIRr+hdgmNLq1Bx21x7el9PfHarYnRv8DOsWxhU2OIlLIeOXdqDFkbFP0m3htnHTkVu7DkRLKWV6wBsTQZGesmJ7XChi/bh1xfFo3iytLQZDEoYUvApmcx6bWOJz6RlMxF/5V4rtwIDAQAB		
+	_autodiscover._tcp	300 IN	SRV	5	0	443	autoconfig.dreamhost.com		
+	_autodiscover._tcp.notices	300 IN	SRV	5	0	443	autoconfig.dreamhost.com		
+	@	300 IN	NS	ns1.dreamhost.com.					
+	@	300 IN	NS	ns2.dreamhost.com.					
+	@	300 IN	NS	ns3.dreamhost.com.					
