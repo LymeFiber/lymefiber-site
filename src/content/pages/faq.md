@@ -7,7 +7,7 @@ labels_csv: ''
 
 ## What about the Transition? 
 
-We have an entire page of questions on the [2026 Transition](about/transition/) page.
+We have an entire page of questions on the [2026 Transition](/about/transition/#answers) page.
 
 ## Can I get LymeFiber at my address?
 
