@@ -35,7 +35,7 @@ DreamHost's dashboard menu names, and Cloudflare's, change from time to time, so
 
 ### 1.1 The zone file: every record, ready to import
 
-`dns/lymefiber.net.zone` holds all 62 of lymefiber.net's DNS records in standard BIND format. They were copied from DreamHost's DNS page on 2026-12-08, and every value was checked against DreamHost's nameserver on 2026-12-10. It is in git along with DreamHost's original export (`dns/Dreamhost DNS names.txt` and `.xlsx`); DNS records are public, so nothing here is secret. `dns/compare-dns.sh` checks that two nameservers (for example Cloudflare's and DreamHost's) give the same answers for every record in the file.
+`dns/lymefiber.net.zone` holds all 62 of lymefiber.net's DNS records in standard BIND format, plus a 63rd that is only for testing: the TXT record `rich.lymefiber.net`, which isn't at DreamHost. The 62 were copied from DreamHost's DNS page on 2026-12-08, and every value was checked against DreamHost's nameserver on 2026-12-10. It is in git along with DreamHost's original export (`dns/Dreamhost DNS names.txt` and `.xlsx`); DNS records are public, so nothing here is secret. `dns/compare-dns.sh` checks that two nameservers (for example Cloudflare's and DreamHost's) give the same answers for every record in the file.
 
 What's in it, in summary:
 
@@ -67,7 +67,7 @@ lymefiber.net has no DNSSEC (no DS record), so nothing needs turning off before 
 4. Choose the **Free** plan.
 5. If the import page asks whether to **proxy imported records**, leave it **off**. The file sets each record's proxy status itself.
 6. Check the result on **DNS → Records**:
-   - There should be **62 records**.
+   - There should be **63 records**: the 62 real ones, plus the `rich` TXT record, which is only for testing.
    - Every record shows **DNS only** (grey cloud) except `test`.
    - Delete anything Cloudflare added that isn't in the zone file. **There must be no records pointing anywhere new.**
 7. Cloudflare shows **two nameservers** (names like `xxx.ns.cloudflare.com`). Write them down.
@@ -191,5 +191,6 @@ The WordPress site returns, as long as its hosting at DreamHost was left alone.
 
 - Update the editor address in `EDITING.md` and the GitHub OAuth App's Homepage URL to `https://www.lymefiber.net`.
 - Optional: remove `test.lymefiber.net` from the Pages project's Custom domains and delete its DNS record in Cloudflare.
+- Remove the test TXT record `rich.lymefiber.net` (the 63rd record) from Cloudflare's DNS, and from `dns/lymefiber.net.zone`. Nothing uses it.
 - Once the new site has run cleanly for a while (and the WordPress backup is safe), set lymefiber.net to **DNS Only** at DreamHost, or otherwise end its web hosting. That doesn't affect anything, since DreamHost's DNS is no longer used. Keep the DreamHost **email** and the **domain registration**.
 - If DreamHost ever changes a mail record (for example a new DKIM key), the change has to be made by hand in Cloudflare, since DreamHost no longer manages the DNS.

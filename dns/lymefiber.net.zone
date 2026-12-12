@@ -8,76 +8,79 @@
 ;; www and the bare domain still point to the WordPress server; they change on launch day.
 
 $ORIGIN lymefiber.net.
-$TTL 300
+$TTL 60
 
 ;; A records
-lymefiber.net.                                             300 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
-ftp.lymefiber.net.                                         300 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
-mail.lymefiber.net.                                        300 IN A     64.90.62.162 ; cf_tags=cf-proxied:false
-mailboxes.lymefiber.net.                                   300 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
-myaccount.lymefiber.net.                                   300 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
-mysql.lymefiber.net.                                       300 IN A     64.90.63.42 ; cf_tags=cf-proxied:false
-mysqled7.lymefiber.net.                                    300 IN A     64.90.63.42 ; cf_tags=cf-proxied:false
-ssh.lymefiber.net.                                         300 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
-webmail.lymefiber.net.                                     300 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
-www.lymefiber.net.                                         300 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
-ftp.myaccount.lymefiber.net.                               300 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
-mail.notices.lymefiber.net.                                300 IN A     64.90.62.162 ; cf_tags=cf-proxied:false
-mailboxes.notices.lymefiber.net.                           300 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
-ssh.myaccount.lymefiber.net.                               300 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
-webmail.notices.lymefiber.net.                             300 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
-www.mailboxes.lymefiber.net.                               300 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
-www.myaccount.lymefiber.net.                               300 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
-www.webmail.lymefiber.net.                                 300 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
-www.mailboxes.notices.lymefiber.net.                       300 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
-www.webmail.notices.lymefiber.net.                         300 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
+lymefiber.net.                                             60 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
+ftp.lymefiber.net.                                         60 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
+mail.lymefiber.net.                                        60 IN A     64.90.62.162 ; cf_tags=cf-proxied:false
+mailboxes.lymefiber.net.                                   60 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
+myaccount.lymefiber.net.                                   60 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
+mysql.lymefiber.net.                                       60 IN A     64.90.63.42 ; cf_tags=cf-proxied:false
+mysqled7.lymefiber.net.                                    60 IN A     64.90.63.42 ; cf_tags=cf-proxied:false
+ssh.lymefiber.net.                                         60 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
+webmail.lymefiber.net.                                     60 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
+www.lymefiber.net.                                         60 IN A     69.163.231.55 ; cf_tags=cf-proxied:false
+ftp.myaccount.lymefiber.net.                               60 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
+mail.notices.lymefiber.net.                                60 IN A     64.90.62.162 ; cf_tags=cf-proxied:false
+mailboxes.notices.lymefiber.net.                           60 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
+ssh.myaccount.lymefiber.net.                               60 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
+webmail.notices.lymefiber.net.                             60 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
+www.mailboxes.lymefiber.net.                               60 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
+www.myaccount.lymefiber.net.                               60 IN A     64.90.55.59 ; cf_tags=cf-proxied:false
+www.webmail.lymefiber.net.                                 60 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
+www.mailboxes.notices.lymefiber.net.                       60 IN A     69.163.136.97 ; cf_tags=cf-proxied:false
+www.webmail.notices.lymefiber.net.                         60 IN A     69.163.136.138 ; cf_tags=cf-proxied:false
 
 ;; CNAME records
-5732548.lymefiber.net.                                     300 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
-account-sandbox.lymefiber.net.                             300 IN CNAME clientportal.gaiia.systems. ; cf_tags=cf-proxied:false
-account.lymefiber.net.                                     300 IN CNAME clientportal.gaiia.systems. ; cf_tags=cf-proxied:false
-autoconfig.lymefiber.net.                                  300 IN CNAME autoconfig.dreamhost.com. ; cf_tags=cf-proxied:false
-em2063.lymefiber.net.                                      300 IN CNAME u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
-em7387.lymefiber.net.                                      300 IN CNAME u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
-order-sandbox.lymefiber.net.                               300 IN CNAME checkout.gaiia.systems. ; cf_tags=cf-proxied:false
-order-wcvt.lymefiber.net.                                  300 IN CNAME waitsfield.crowdfiber.com. ; cf_tags=cf-proxied:false
-order.lymefiber.net.                                       300 IN CNAME checkout.gaiia.systems. ; cf_tags=cf-proxied:false
-test.lymefiber.net.                                        300 IN CNAME lymefiber-site.pages.dev. ; cf_tags=cf-proxied:true
-url9064.lymefiber.net.                                     300 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
-2rn2hjyqhluifatdt63a446ghq5v253t._domainkey.lymefiber.net. 300 IN CNAME 2rn2hjyqhluifatdt63a446ghq5v253t.dkim.amazonses.com. ; cf_tags=cf-proxied:false
-52776566.notices.lymefiber.net.                            300 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
-7wj75rx5ehatd44qy3ffno7lafrplrzh._domainkey.lymefiber.net. 300 IN CNAME 7wj75rx5ehatd44qy3ffno7lafrplrzh.dkim.amazonses.com. ; cf_tags=cf-proxied:false
-autoconfig.notices.lymefiber.net.                          300 IN CNAME autoconfig.dreamhost.com. ; cf_tags=cf-proxied:false
-cmmeug7wdvgj7yh6tzcn3sl6knj76pfe._domainkey.lymefiber.net. 300 IN CNAME cmmeug7wdvgj7yh6tzcn3sl6knj76pfe.dkim.amazonses.com. ; cf_tags=cf-proxied:false
-em7906.notices.lymefiber.net.                              300 IN CNAME u52776566.wl067.sendgrid.net. ; cf_tags=cf-proxied:false
-s1._domainkey.lymefiber.net.                               300 IN CNAME s1.domainkey.u5732548.wl049.sendgrid.net. ; cf_tags=cf-proxied:false
-s2._domainkey.lymefiber.net.                               300 IN CNAME s2.domainkey.u5732548.wl049.sendgrid.net. ; cf_tags=cf-proxied:false
-sg._domainkey.lymefiber.net.                               300 IN CNAME sg.domainkey.u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
-sg2._domainkey.lymefiber.net.                              300 IN CNAME sg2.domainkey.u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
-url2569.notices.lymefiber.net.                             300 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
-s1._domainkey.notices.lymefiber.net.                       300 IN CNAME s1.domainkey.u52776566.wl067.sendgrid.net. ; cf_tags=cf-proxied:false
-s2._domainkey.notices.lymefiber.net.                       300 IN CNAME s2.domainkey.u52776566.wl067.sendgrid.net. ; cf_tags=cf-proxied:false
+5732548.lymefiber.net.                                     60 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
+account-sandbox.lymefiber.net.                             60 IN CNAME clientportal.gaiia.systems. ; cf_tags=cf-proxied:false
+account.lymefiber.net.                                     60 IN CNAME clientportal.gaiia.systems. ; cf_tags=cf-proxied:false
+autoconfig.lymefiber.net.                                  60 IN CNAME autoconfig.dreamhost.com. ; cf_tags=cf-proxied:false
+em2063.lymefiber.net.                                      60 IN CNAME u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
+em7387.lymefiber.net.                                      60 IN CNAME u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
+order-sandbox.lymefiber.net.                               60 IN CNAME checkout.gaiia.systems. ; cf_tags=cf-proxied:false
+order-wcvt.lymefiber.net.                                  60 IN CNAME waitsfield.crowdfiber.com. ; cf_tags=cf-proxied:false
+order.lymefiber.net.                                       60 IN CNAME checkout.gaiia.systems. ; cf_tags=cf-proxied:false
+test.lymefiber.net.                                        60 IN CNAME lymefiber-site.pages.dev. ; cf_tags=cf-proxied:true
+url9064.lymefiber.net.                                     60 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
+2rn2hjyqhluifatdt63a446ghq5v253t._domainkey.lymefiber.net. 60 IN CNAME 2rn2hjyqhluifatdt63a446ghq5v253t.dkim.amazonses.com. ; cf_tags=cf-proxied:false
+52776566.notices.lymefiber.net.                            60 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
+7wj75rx5ehatd44qy3ffno7lafrplrzh._domainkey.lymefiber.net. 60 IN CNAME 7wj75rx5ehatd44qy3ffno7lafrplrzh.dkim.amazonses.com. ; cf_tags=cf-proxied:false
+autoconfig.notices.lymefiber.net.                          60 IN CNAME autoconfig.dreamhost.com. ; cf_tags=cf-proxied:false
+cmmeug7wdvgj7yh6tzcn3sl6knj76pfe._domainkey.lymefiber.net. 60 IN CNAME cmmeug7wdvgj7yh6tzcn3sl6knj76pfe.dkim.amazonses.com. ; cf_tags=cf-proxied:false
+em7906.notices.lymefiber.net.                              60 IN CNAME u52776566.wl067.sendgrid.net. ; cf_tags=cf-proxied:false
+s1._domainkey.lymefiber.net.                               60 IN CNAME s1.domainkey.u5732548.wl049.sendgrid.net. ; cf_tags=cf-proxied:false
+s2._domainkey.lymefiber.net.                               60 IN CNAME s2.domainkey.u5732548.wl049.sendgrid.net. ; cf_tags=cf-proxied:false
+sg._domainkey.lymefiber.net.                               60 IN CNAME sg.domainkey.u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
+sg2._domainkey.lymefiber.net.                              60 IN CNAME sg2.domainkey.u930417.wl168.sendgrid.net. ; cf_tags=cf-proxied:false
+url2569.notices.lymefiber.net.                             60 IN CNAME sendgrid.net. ; cf_tags=cf-proxied:false
+s1._domainkey.notices.lymefiber.net.                       60 IN CNAME s1.domainkey.u52776566.wl067.sendgrid.net. ; cf_tags=cf-proxied:false
+s2._domainkey.notices.lymefiber.net.                       60 IN CNAME s2.domainkey.u52776566.wl067.sendgrid.net. ; cf_tags=cf-proxied:false
 
 ;; MX records
-lymefiber.net.                                             300 IN MX    0 mx1.mailchannels.net.
-lymefiber.net.                                             300 IN MX    0 mx2.mailchannels.net.
-mail.lymefiber.net.                                        300 IN MX    0 mx2.mailchannels.net.
-mail.lymefiber.net.                                        300 IN MX    0 mx1.mailchannels.net.
-notices.lymefiber.net.                                     300 IN MX    0 mx1.mailchannels.net.
-notices.lymefiber.net.                                     300 IN MX    0 mx2.mailchannels.net.
-mail.notices.lymefiber.net.                                300 IN MX    0 mx2.mailchannels.net.
-mail.notices.lymefiber.net.                                300 IN MX    0 mx1.mailchannels.net.
+lymefiber.net.                                             60 IN MX    0 mx1.mailchannels.net.
+lymefiber.net.                                             60 IN MX    0 mx2.mailchannels.net.
+mail.lymefiber.net.                                        60 IN MX    0 mx2.mailchannels.net.
+mail.lymefiber.net.                                        60 IN MX    0 mx1.mailchannels.net.
+notices.lymefiber.net.                                     60 IN MX    0 mx1.mailchannels.net.
+notices.lymefiber.net.                                     60 IN MX    0 mx2.mailchannels.net.
+mail.notices.lymefiber.net.                                60 IN MX    0 mx2.mailchannels.net.
+mail.notices.lymefiber.net.                                60 IN MX    0 mx1.mailchannels.net.
 
 ;; TXT records
-lymefiber.net.                                             300 IN TXT   "v=spf1 mx include:netblocks.dreamhost.com include:relay.mailchannels.net include:amazonses.com -all"
-_amazonses.lymefiber.net.                                  300 IN TXT   "pS+tzSsctZh4IzjIEmaEDnpu2nJP9C6/HEcrdGgRYvo="
-_dmarc.lymefiber.net.                                      300 IN TXT   "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc@8bbag26h.uriports.com; ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1"
-_twilio.lymefiber.net.                                     300 IN TXT   "twilio-domain-verification=f94a23e31e03474ce910c91b7e885f82"
-_dmarc.notices.lymefiber.net.                              300 IN TXT   "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc@8bbag26h.uriports.com, mailto:dmarc_agg@vali.email; ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1"
-_twilio.notices.lymefiber.net.                             300 IN TXT   "twilio-domain-verification=f94a23e31e03474ce910c91b7e885f82"
-dreamhost._domainkey.lymefiber.net.                        300 IN TXT   "v=DKIM1; k=rsa; h=sha256;  p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyuteVF7+lzFNDe5i5WJVOq0E/FuId23KwU5yH1z/2RulYp5G7ECC1C0p/mHV1Onx13M3xPsj3+G2FgrNsMvgKy1qdY74/hASztZW7BsWuS4ug8P7pPKDRog680F0BH+Fe3t5jaYXqhpUX/YvGcrFf06ElOx89Shx66ZeAi6kMtQwy056fl94IN" "VMvQqk+SPyvPZyf0b/zMU3aOW0xkXEnVoAuAhg5WF8r6EN1VE+SPNUuK6OR+fb4a+E/aK1O2T49dv1qDG2u7Oaws2x1WA1ND+tFQhBHoN/4h4WQCjScJqtSCF1vXvKUiMhmTk+uxLQKUJX8e8MLLhzu8qtgyH0+wIDAQAB"
-dreamhost._domainkey.notices.lymefiber.net.                300 IN TXT   "v=DKIM1; k=rsa; h=sha256;  p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvT6/o3KqSMjc0VBNH/aspKJTQpwxi/LKPpyEcVw1Sgc3qAIQF6x49YUtAGkIXu4s+hdAvOtDm7EG0+FJeQGVXxxLfVYBE77VihOrJSZCGaER3btFnQ+/6h7ihe1h6yoa8Y9BoJRdFamrJa8j8REAKzpbHZUZB87qoXXCB4Z+/1+N4Pn06Lwh03" "gd6eRTDERCyqw3n8UCj08haoIRr+hdgmNLq1Bx21x7el9PfHarYnRv8DOsWxhU2OIlLIeOXdqDFkbFP0m3htnHTkVu7DkRLKWV6wBsTQZGesmJ7XChi/bh1xfFo3iytLQZDEoYUvApmcx6bWOJz6RlMxF/5V4rtwIDAQAB"
+lymefiber.net.                                             60 IN TXT   "v=spf1 mx include:netblocks.dreamhost.com include:relay.mailchannels.net include:amazonses.com -all"
+_amazonses.lymefiber.net.                                  60 IN TXT   "pS+tzSsctZh4IzjIEmaEDnpu2nJP9C6/HEcrdGgRYvo="
+_dmarc.lymefiber.net.                                      60 IN TXT   "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc@8bbag26h.uriports.com; ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1"
+_twilio.lymefiber.net.                                     60 IN TXT   "twilio-domain-verification=f94a23e31e03474ce910c91b7e885f82"
+_dmarc.notices.lymefiber.net.                              60 IN TXT   "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc@8bbag26h.uriports.com, mailto:dmarc_agg@vali.email; ruf=mailto:dmarc@8bbag26h.uriports.com;fo=1"
+_twilio.notices.lymefiber.net.                             60 IN TXT   "twilio-domain-verification=f94a23e31e03474ce910c91b7e885f82"
+dreamhost._domainkey.lymefiber.net.                        60 IN TXT   "v=DKIM1; k=rsa; h=sha256;  p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyuteVF7+lzFNDe5i5WJVOq0E/FuId23KwU5yH1z/2RulYp5G7ECC1C0p/mHV1Onx13M3xPsj3+G2FgrNsMvgKy1qdY74/hASztZW7BsWuS4ug8P7pPKDRog680F0BH+Fe3t5jaYXqhpUX/YvGcrFf06ElOx89Shx66ZeAi6kMtQwy056fl94IN" "VMvQqk+SPyvPZyf0b/zMU3aOW0xkXEnVoAuAhg5WF8r6EN1VE+SPNUuK6OR+fb4a+E/aK1O2T49dv1qDG2u7Oaws2x1WA1ND+tFQhBHoN/4h4WQCjScJqtSCF1vXvKUiMhmTk+uxLQKUJX8e8MLLhzu8qtgyH0+wIDAQAB"
+dreamhost._domainkey.notices.lymefiber.net.                60 IN TXT   "v=DKIM1; k=rsa; h=sha256;  p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvT6/o3KqSMjc0VBNH/aspKJTQpwxi/LKPpyEcVw1Sgc3qAIQF6x49YUtAGkIXu4s+hdAvOtDm7EG0+FJeQGVXxxLfVYBE77VihOrJSZCGaER3btFnQ+/6h7ihe1h6yoa8Y9BoJRdFamrJa8j8REAKzpbHZUZB87qoXXCB4Z+/1+N4Pn06Lwh03" "gd6eRTDERCyqw3n8UCj08haoIRr+hdgmNLq1Bx21x7el9PfHarYnRv8DOsWxhU2OIlLIeOXdqDFkbFP0m3htnHTkVu7DkRLKWV6wBsTQZGesmJ7XChi/bh1xfFo3iytLQZDEoYUvApmcx6bWOJz6RlMxF/5V4rtwIDAQAB"
 
 ;; SRV records
-_autodiscover._tcp.lymefiber.net.                          300 IN SRV   5 0 443 autoconfig.dreamhost.com.
-_autodiscover._tcp.notices.lymefiber.net.                  300 IN SRV   5 0 443 autoconfig.dreamhost.com.
+_autodiscover._tcp.lymefiber.net.                          60 IN SRV   5 0 443 autoconfig.dreamhost.com.
+_autodiscover._tcp.notices.lymefiber.net.                  60 IN SRV   5 0 443 autoconfig.dreamhost.com.
+
+;; Records for testing
+rich.lymefiber.net.                                        60 IN TXT   "rich2"
