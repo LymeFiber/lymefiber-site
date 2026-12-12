@@ -78,3 +78,9 @@ Here's the information we posted in the announcement:
 
 >
 > To complete the migration, technicians will be physically moving fiber jumpers and network connections at multiple locations throughout the LymeFiber network. This work requires coordination among several field and network teams and must be performed when the full technical staff is available to quickly identify and resolve any issues that may arise. Performing the transition during the day allows us to have the right personnel and resources in place to complete the cutover safely, efficiently, and with the least overall disruption.  We appreciate your understanding as we complete this important upgrade.
+
+**Q: I have very little reception, only 1 line incoming on my iPhone. We need a tower?**
+
+I agree - the cell service in Lyme is not very good. However, cell service is provided by the cell phone companies, not LymeFiber. 
+
+I will note that when you are in your home, you can usually use the Wi-Fi Calling option on the phone to use the Wi-Fi within your house to make a strong phone connection. Ask your cell phone company for more details.
