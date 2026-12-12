@@ -7,7 +7,6 @@ labels_csv: ''
 
 On 16 December 2026 at 10am, LymeFiber will change to WCVT to handle your support, repairs, and billing. See the [Answers!](#answers) section below for more information.
 
-
 Your price, speed, and phone number stay the same.
 As the transition date gets closer, this page will have more specific information.
 
@@ -72,17 +71,17 @@ If your work requires network access, perhaps you could find an alternate locati
 
 **Q: Couldn't you do this at midnight so it will not affect anyone?**
 
-It would be less intrusive to schedule this work in the wee hours. However, this new system requires connections from multiple vendors, and as explained below, coordination between a few teams. 
+Although it would be less intrusive to schedule this work in the wee hours, this new system requires connections from multiple vendors, and as explained below, coordination between a few teams. 
 
-Given that any customer’s outage would be quite short, we felt that making the change in daylight hours would have fully-staffed teams from all our vendors available to fix anything that runs awry.
+Given that any customer’s outage would be quite short, we felt that making the change in daylight hours would allow for fully-staffed teams from all our vendors available to fix anything that runs awry.
 
 Here's the information we posted in the announcement:
 
 >
 > To complete the migration, technicians will be physically moving fiber jumpers and network connections at multiple locations throughout the LymeFiber network. This work requires coordination among several field and network teams and must be performed when the full technical staff is available to quickly identify and resolve any issues that may arise. Performing the transition during the day allows us to have the right personnel and resources in place to complete the cutover safely, efficiently, and with the least overall disruption.  We appreciate your understanding as we complete this important upgrade.
 
-**Q: I have very little reception, only 1 line incoming on my iPhone. We need a tower?**
+**Q: I have very little cell phone reception, only 1 line incoming on my iPhone. We need a tower?**
 
 I agree - the cell service in Lyme is not very good. However, cell service is provided by the cell phone companies, not LymeFiber. 
 
-I will note that when you are in your home, you can usually use the Wi-Fi Calling option on the phone to use the Wi-Fi within your house to make a strong phone connection. Ask your cell phone company for more details.
+I will note that when you are home, you can usually use the Wi-Fi within your house to make a strong phone connection. Ask your cell phone company for information about "Wi-Fi Calling".
