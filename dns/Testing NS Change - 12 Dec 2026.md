@@ -1,7 +1,7 @@
 # Testing NS Change - 12 Dec 2026
 
 **Conclusion:** Things seem to have worked as expected.
-Switching the NS records on Dreamhost answers with answers exactly as expected. 
+Switching the NS records from Dreamhost to Cloudflare returns answers exactly as expected. 
 
 ## Pre-switch of NS to Cloudflare 
 
@@ -69,7 +69,7 @@ Checked 59 name/type pairs (name, type, TTL, value): 2 differ or are missing.
 ```
 
 
-Querying 8.8.8.8 shows that Cloudflare is answering for `richb.lymefiber.net`
+Querying 8.8.8.8 shows that Cloudflare is answering for `rich.lymefiber.net`
 
 ```
 ?1 dns % sh compare-dns.sh --recursion ns1.dreamhost.com 8.8.8.8
