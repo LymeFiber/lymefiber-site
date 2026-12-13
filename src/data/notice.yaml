@@ -1,4 +1,4 @@
-enabled: false
-level: maintenance
-message: This is a test. If this were a real emergency, I would have no idea what to do
+enabled: true
+level: info
+message: Last chance to retrieve your voicemails from https://portal.gwi.net
 posted_at: 2026-11-23T07:45:00
