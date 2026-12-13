@@ -17,8 +17,10 @@ const cards = [
     <section class="hero">
       <h1>{title}</h1>
       <p>{description}</p>
-      <a class="button" href={signup_url}>Sign Up</a>
-      <a class="button button--outline" href="/plans/">See Plans</a>
+      <div class="hero__buttons">
+        <a class="button button--outline" href={signup_url}>Sign Up</a>
+        <a class="button button--outline" href="/plans/">See Plans</a>
+      </div>
     </section>
   </div>
   <div class="cards">
