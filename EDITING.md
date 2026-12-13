@@ -2,7 +2,7 @@
 
 This guide is for anyone who updates the LymeFiber website: posting an outage notice, changing a page, replacing a PDF, or updating contact details. You don't need to know any code.
 
-**Editor address:** https://test.lymefiber.net/admin/ (after launch: https://lymefiber.net/admin/)
+**Editor address:** https://www.lymefiber.net/admin/
 
 ---
 
@@ -171,7 +171,9 @@ The **Traffic report** shows the last 7 days of:
 - **Redirects used:** old addresses that were sent on to a new page. This shows how many people still use old bookmarks.
 - **Searches that found nothing:** what people typed into the site's search box (the magnifying glass) when no page matched. If the same thing comes up often, consider adding it to the FAQ or to a page, using the words people search for.
 
-To open it, click **Traffic report** at the bottom left of the editor (or go to `/admin/traffic/`). You must be signed in to the editor. If the page asks you to sign in, open the editor, sign in, and come back.
+To open it, click **Traffic report** at the bottom left of the editor (or go to `/admin/traffic/`). You must be signed in to the editor. If the page asks you to sign in, open the editor, sign in, and come back. Sign-in is separate for each site address, so being signed in at the old test address doesn't count.
+
+The daily totals include automated visits (search engines, and scanners probing for weaknesses), not just people. A sudden jump, especially in 404s, is usually a scanner.
 
 **What to do with a 404:**
 

@@ -1,6 +1,16 @@
 # Transition: moving the test site to www.lymefiber.net
 
-How the DNS change works, and the exact steps to do it. See also the "Launch day" checklist in `HANDOFF.md`.
+How the DNS change works, and the exact steps to do it. What is left to do is also listed under "Launch" in `HANDOFF.md`.
+
+## Status: the new site is live
+
+As of **2026-12-13**, **https://www.lymefiber.net** shows the new site, served by Cloudflare Pages.
+
+- **Phase 1 is done:** the nameservers were changed to Cloudflare's on 2026-12-12 (results in `dns/Testing NS Change - 12 Dec 2026.md`).
+- **The Phase 2 switch is done:** `www` points to the new site, the bare `lymefiber.net` redirects to it, and search engines are allowed in.
+- **Still to do:** any checks in section 2.4 not yet made (email, editor login, Traffic report), and the cleanup under "Afterward".
+
+The rest of this document is the plan as it was written before launch. Keep it for the rollback steps and as a record. **Don't re-import `dns/lymefiber.net.zone` as it stands:** its `www` and `lymefiber.net` A records still point to the old WordPress server.
 
 ## The plan in one paragraph
 
@@ -117,7 +127,7 @@ At DreamHost, set the nameservers back to `ns1.dreamhost.com`, `ns2.dreamhost.co
    - `site_url` in `public/admin/config.yml`
    - the `Sitemap:` line in `public/robots.txt`
 
-   **Done on the `transition` branch**: merge it to `main` on launch day instead of editing these by hand.
+   **Done:** merged into `main` on 2026-12-13.
 
    This fixes the sitemap, robots.txt, canonical links and social-sharing previews.
 3. **Let search engines in:** in the Cloudflare Pages project, delete the `SITE_NOINDEX` variable (Settings → Variables), then redeploy (Deployments → ⋯ → Retry).
@@ -189,7 +199,7 @@ The WordPress site returns, as long as its hosting at DreamHost was left alone.
 
 ## Afterward
 
-- Update the editor address in `EDITING.md` and the GitHub OAuth App's Homepage URL to `https://www.lymefiber.net`.
+- Update the GitHub OAuth App's Homepage URL to `https://www.lymefiber.net`. (The editor address in `EDITING.md` is done.)
 - Optional: remove `test.lymefiber.net` from the Pages project's Custom domains and delete its DNS record in Cloudflare.
 - Remove the test TXT record `rich.lymefiber.net` (the 63rd record) from Cloudflare's DNS, and from `dns/lymefiber.net.zone`. Nothing uses it.
 - Once the new site has run cleanly for a while (and the WordPress backup is safe), set lymefiber.net to **DNS Only** at DreamHost, or otherwise end its web hosting. That doesn't affect anything, since DreamHost's DNS is no longer used. Keep the DreamHost **email** and the **domain registration**.
