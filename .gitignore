@@ -26,3 +26,4 @@ public/documents/OLD/
 functions/_lib/rules.generated.js
 # local Cloudflare dev state (wrangler pages dev)
 .wrangler/
+

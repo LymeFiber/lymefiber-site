@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://lymefiber.net/sitemap-index.xml
+Sitemap: https://www.lymefiber.net/sitemap-index.xml

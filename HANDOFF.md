@@ -8,9 +8,9 @@ Everything account-specific is listed here so the site can be handed on.
 |---|---|---|
 | GitHub repository | `LymeFiber/lymefiber-site` (public; moved from `richb-hanover/lymefiber-site` on 2026-11-09) | `public/admin/config.yml` (`backend.repo`); `EDITING.md` links |
 | Cloudflare Pages project | `lymefiber-site` → https://lymefiber-site.pages.dev, production branch `main` | Cloudflare dashboard |
-| Domain registrar and DNS | **DreamHost** for both. lymefiber.net's DNS stays at DreamHost; it is **not** moved to Cloudflare (decided 2026-11-24). Email (MX via MailChannels, SPF/DKIM/DMARC) is unaffected. | DreamHost panel → Domains |
-| Live address (after launch) | https://www.lymefiber.net (DreamHost DNS: CNAME `www` → `lymefiber-site.pages.dev`). The bare `lymefiber.net` redirects there from DreamHost, because Cloudflare Pages can only serve a bare domain whose DNS is on Cloudflare. | Pages project → Custom domains; DreamHost panel |
-| Test address | https://test.lymefiber.net (DreamHost DNS: CNAME `test` → `lymefiber-site.pages.dev`) | Pages project → Custom domains |
+| Domain registrar and DNS | Registrar: **DreamHost**. DNS: **moving to Cloudflare** (decided 2026-12-08, replacing the 2026-11-24 plan to keep it at DreamHost; see `TRANSITION.md`). Until Phase 1 of the transition is done, DNS is still at DreamHost. Email stays at DreamHost (MX via MailChannels); its records are copied to Cloudflare unchanged. | DreamHost panel → Domains; Cloudflare dashboard → lymefiber.net → DNS |
+| Live address (after launch) | https://www.lymefiber.net (Pages custom domain, Cloudflare DNS). The bare `lymefiber.net` is sent there by a Cloudflare Redirect Rule, keeping the path. | Pages project → Custom domains; Cloudflare → lymefiber.net → Rules |
+| Test address | https://test.lymefiber.net (CNAME `test` → `lymefiber-site.pages.dev`, at DreamHost until DNS moves, then at Cloudflare) | Pages project → Custom domains |
 | Build settings | Framework Astro, build `npm run build`, output `dist`; variables `NODE_VERSION=26`, `SITE_NOINDEX=1` (until launch) | Pages project → Settings |
 | Editor login helper (Worker) | `lymefiber-cms-auth` → https://lymefiber-cms-auth.richard-e-brown.workers.dev | `public/admin/config.yml` (`backend.base_url`); source in `cms-auth/` |
 | Login helper allowed sites | `lymefiber-site.pages.dev, test.lymefiber.net, lymefiber.net, www.lymefiber.net` | `cms-auth/wrangler.toml` (`ALLOWED_DOMAINS`) |
@@ -23,22 +23,24 @@ Everything account-specific is listed here so the site can be handed on.
 
 Do this after the WCVT cutover, once managers have approved the test site.
 
-DNS stays at DreamHost (we are **not** moving it to Cloudflare). Cloudflare Pages can serve `www.lymefiber.net` through a DreamHost CNAME, but it cannot serve the bare `lymefiber.net` unless Cloudflare runs the DNS. So the site lives at **www.lymefiber.net**, and DreamHost redirects the bare domain there.
+The full step-by-step is in **`TRANSITION.md`**. In short:
+
+lymefiber.net's DNS moves from DreamHost to Cloudflare (the domain stays registered at DreamHost). DreamHost can't keep its DNS and also redirect the bare domain: a custom `www` CNAME there requires setting the domain to "DNS Only", which turns off the hosting that would do the redirect. With DNS at Cloudflare, the site lives at **www.lymefiber.net** and a Cloudflare Redirect Rule sends the bare `lymefiber.net` there, keeping the path.
+
+**Phase 1, a week or so before launch:** add lymefiber.net to Cloudflare with an exact copy of DreamHost's records (every record DNS only, except `test`), then switch the nameservers at DreamHost. Nothing visible changes: WordPress and email keep working. Check email before going on.
+
+**Phase 2, launch day:**
 
 1. **Update Site Settings** in the editor with WCVT's phone numbers, emails, portal and sign-up addresses.
 2. **Make www the site's own address** (a code change, then push): `site` in `astro.config.mjs`, the fallback in `src/layouts/BaseLayout.astro`, and `site_url` in `public/admin/config.yml` all become `https://www.lymefiber.net`. This fixes the sitemap, canonical links and social-sharing previews.
 3. **Let search engines in:** in the Pages project, delete the `SITE_NOINDEX` variable, then redeploy (Deployments → ⋯ → Retry).
-4. **Attach www in Cloudflare first:** Pages project → Custom domains → Set up a domain → `www.lymefiber.net`. Cloudflare will say which CNAME it expects. (Do this *before* step 5: a CNAME that Cloudflare doesn't know about yet gives visitors a 522 error.)
-5. **Point www at Cloudflare in DreamHost:** DreamHost panel → Domains → DNS for lymefiber.net → `www` CNAME `lymefiber-site.pages.dev`, replacing the current `www` A record (today `69.163.231.55`, the WordPress server). If DreamHost won't let you edit `www` because its web hosting manages that record, first change lymefiber.net's hosting to **Redirect** (step 6); if it still won't, ask DreamHost support to let `www` be a custom CNAME. Wait until the Custom domains page shows `www.lymefiber.net` as **Active** (it issues the certificate itself; lymefiber.net has no CAA records, so nothing blocks it).
-6. **Redirect the bare domain at DreamHost:** set lymefiber.net to redirect to `https://www.lymefiber.net`, **keeping the path**, so an old link such as `https://lymefiber.net/faq/` lands on `https://www.lymefiber.net/faq/` (and the site then sends it on to `/support/faq/`). Keep DreamHost's free Let's Encrypt certificate on lymefiber.net so `https://lymefiber.net/...` redirects without a security warning.
-7. **Don't touch email records.** MX, SPF, DKIM and DMARC stay exactly as they are at DreamHost.
-8. **Check:**
-   - `https://www.lymefiber.net/` shows the new site; `http://` versions redirect to `https://`.
-   - `https://lymefiber.net/faq/` → `https://www.lymefiber.net/faq/` → `/support/faq/`.
-   - The editor login works at `https://www.lymefiber.net/admin/`, and the Traffic report shows hits for `www.lymefiber.net`.
-   - An email sent to and from a `@lymefiber.net` address still arrives.
-9. Update the editor address in `EDITING.md` and the OAuth App's Homepage URL to `https://www.lymefiber.net`.
-10. Optional: remove `test.lymefiber.net` from Custom domains and its CNAME at DreamHost.
+4. **Attach www:** Pages project → Custom domains → Set up a custom domain → `www.lymefiber.net` → **Cloudflare DNS**. Cloudflare replaces the `www` record and issues the certificate.
+5. **Redirect the bare domain:** point the `lymefiber.net` record at the placeholder `192.0.2.1`, **proxied**, and add a Redirect Rule: hostname `lymefiber.net` → `concat("https://www.lymefiber.net", http.request.uri.path)`, 301, keep the query string. Turn on **Always Use HTTPS**.
+6. **Don't touch email records.**
+7. **Check** (commands in `TRANSITION.md`): the new site at `https://www.lymefiber.net/`; `https://lymefiber.net/faq/` → `https://www.lymefiber.net/faq/` → `/support/faq/`; the editor login and Traffic report; `order.` and `account.`; email in both directions.
+8. Update the editor address in `EDITING.md` and the OAuth App's Homepage URL to `https://www.lymefiber.net`.
+9. Optional: remove `test.lymefiber.net` from Custom domains and its DNS record.
+10. Later: end the WordPress hosting at DreamHost. Keep the DreamHost email and the domain registration.
 
 ## GitHub repository (done)
 
@@ -56,7 +58,7 @@ The repository belongs to the **LymeFiber** GitHub organization: `LymeFiber/lyme
 - To add someone: **Manage Account → Members → Invite**, with the **Super Administrator** role. They accept from their email and set up their own two-factor.
 - To hand over: invite the successor, confirm they can log in, then they remove the departing person's membership.
 - Keep at least two Super Administrators at all times (for example, a second board member), so the account is never locked to one person who becomes unavailable.
-- lymefiber.net's DNS and email stay at DreamHost, so Cloudflare logins that use an `@lymefiber.net` address are not affected by the website launch. Each person should keep their own two-factor backup codes.
+- Once lymefiber.net's DNS is on Cloudflare, a mistake in its DNS records (or losing access to the account) can also stop `@lymefiber.net` email, including email to any Cloudflare login that uses such an address. Prefer a non-`@lymefiber.net` email for at least one Super Administrator, and each person should keep their own two-factor backup codes.
 
 **GitHub:** editors use their own GitHub accounts, added as collaborators on the repository. Day-to-day editing (outage notices, pages, PDFs) only needs GitHub access, not Cloudflare.
 
@@ -103,6 +105,10 @@ The magnifying glass in the header opens a search box. It uses [Pagefind](https:
 2. Remove the `TRAFFIC_DB` binding from the Pages project and delete the `lymefiber-traffic` database.
 
 ## Change log
+
+### 2026-12-08
+
+- **DNS moves to Cloudflare.** This replaces the 2026-11-24 decision to keep DNS at DreamHost. DreamHost only allows a custom `www` CNAME after setting the domain to "DNS Only", which turns off its hosting, so it could no longer redirect the bare `lymefiber.net`. The domain stays registered at DreamHost, and email stays at DreamHost. Steps are in the new `TRANSITION.md`; the Launch day section above is rewritten to match.
 
 ### 2026-11-29
 

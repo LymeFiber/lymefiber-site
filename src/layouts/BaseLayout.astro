@@ -18,7 +18,7 @@ interface Props {
   searchable?: boolean;
 }
 const { title, description = '', permalink, notice, breadcrumbs = [], bodyClass, searchable = true } = Astro.props;
-const site = Astro.site ?? new URL('https://lymefiber.net');
+const site = Astro.site ?? new URL('https://www.lymefiber.net');
 const canonical = new URL(permalink, site).href;
 const ogImage = new URL('/og-image.png', site).href;
 // Set SITE_NOINDEX=1 in Cloudflare until launch so the test site stays out of search results.
