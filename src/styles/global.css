@@ -203,8 +203,8 @@ main { display: block; min-height: 50vh; }
 .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 /* Photo behind the hero. It is aligned to the top so the dark text sits on the bright sky, above the hill.
    The buttons sit a third of the way up from the bottom, on the hillside. The first row of cards overlaps the photo by --overlap
-   (about a third of a card's height). */
-.hero-photo { --overlap: 2.6rem; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; background: #a9cdea; margin-bottom: calc(-1 * var(--overlap)); padding-top: 1.5rem; min-height: 28.8rem; }
+   (about two thirds of a card's height; one third on phones, to leave more of the hill showing). */
+.hero-photo { --overlap: 5.1rem; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; background: #a9cdea; margin-bottom: calc(-1 * var(--overlap)); padding-top: 1.5rem; min-height: 28.8rem; }
 /* The minimum width stops the photo shrinking on small screens, which would raise the hill behind the text. */
 .hero-photo__img { position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: -1; width: 100%; min-width: 1350px; max-width: none; height: 100%; object-fit: cover; object-position: 50% 0; }
 .hero-photo .hero { flex: 1; display: flex; flex-direction: column; padding-bottom: 8.3rem; }
@@ -212,7 +212,7 @@ main { display: block; min-height: 50vh; }
 .hero-photo ~ .cards { position: relative; z-index: 1; }
 .hero-photo ~ .cards .card { box-shadow: 0 4px 16px rgb(0 0 0 / 0.15); }
 @media (max-width: 600px) {
-  .hero-photo { padding-top: 0; min-height: 27rem; }
+  .hero-photo { --overlap: 2.6rem; padding-top: 0; min-height: 27rem; }
   .hero-photo .hero { padding-top: 2.25rem; padding-bottom: 7.7rem; }
   .hero-photo__img { min-width: 1750px; }
 }
