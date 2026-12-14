@@ -12,12 +12,17 @@ const cards = [
 ];
 ---
 <BaseLayout title={title} description={description} permalink={permalink} bodyClass="home">
-  <section class="hero">
-    <h1>{title}</h1>
-    <p>{description}</p>
-    <a class="button" href={signup_url}>Sign Up</a>
-    <a class="button button--outline" href="/plans/">See Plans</a>
-  </section>
+  <div class="hero-photo">
+    <img class="hero-photo__img" src="/images/post-pond-hero.jpg" alt="" width="1600" height="781" fetchpriority="high" />
+    <section class="hero">
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <div class="hero__buttons">
+        <a class="button button--outline" href={signup_url}>Sign Up</a>
+        <a class="button button--outline" href="/plans/">See Plans</a>
+      </div>
+    </section>
+  </div>
   <div class="cards">
     {cards.map((c) => (
       <a class="card" href={c.href}><h2>{c.title}</h2><p>{c.text}</p></a>
