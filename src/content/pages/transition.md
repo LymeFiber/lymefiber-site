@@ -5,6 +5,12 @@ permalink: /about/transition/
 labels_csv: ''
 ---
 
+**Update:** LymeFiber transition is complete. All systems go! Services have been restored and the conversion is complete. 
+
+Having an issue with your service? Some users may simply need to power-cycle their internet router to fix any issues. Unplug the power cord for 1 full minute. After plugging it back in, it should reconnect after a few minutes. Our support team is available to help. Call us @ 603-795-0915. Thanks!
+
+**_Previous note_**
+
 On 16 December 2026 at 10am, LymeFiber will change to using a new network operator to handle support, repairs, and billing for our subscribers. See the [Answers!](#answers) section below for specific information about the transition day.
 
 ## What is not changing
