@@ -1,4 +1,4 @@
 enabled: true
-level: info
-message: Deadline to retrieve your voicemails from https://portal.gwi.net is 9am December 16
+level: maintenance
+message: 'Transition cutover this morning: Expect brief outages beginning at 10am'
 posted_at: 2026-11-23T07:45:00
