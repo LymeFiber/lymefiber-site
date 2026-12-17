@@ -1,4 +1,4 @@
 enabled: true
-level: maintenance
-message: 'LymeFiber Network Alert: All systems go! Services have been restored and the conversion is complete. Having an issue with your service? Some users may simply need to power-cycle their internet router to fix any issues. Unplug the power cord for 1 full minute. After plugging it back in, it should reconnect after a few minutes. Our support team is available to help. Call us @ 603-795-0915. Thanks!'
-posted_at: 2026-12-16T10:48:00
+level: info
+message: Our network conversion is complete! Please note some users have been impacted by storm related commercial power outages last night. If your power is restored and you are still having a LymeFiber service issue, please call support team at 603-795-0915. Thanks!
+posted_at: 2026-12-17T09:35:00
