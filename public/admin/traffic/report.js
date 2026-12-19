@@ -144,9 +144,9 @@ function view(data, state, render, load) {
 
   return [
     days, hosts,
-    el('h2', {}, 'Not found (404)'), controls, nfTable,
-    el('h2', {}, 'Redirects used'), rdTable,
     el('h2', {}, 'Searches that found nothing'), srTable,
+    el('h2', {}, 'Redirects used'), rdTable,
+    el('h2', {}, 'Not found (404)'), controls, nfTable,
   ].filter(Boolean);
 }
 
