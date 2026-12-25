@@ -57,6 +57,15 @@ Thank you for being a LymeFiber customer.
 4. You will be required to change your password. 
 5. Then create a **PIN** that allows you to pick up voicemails, and create a **greeting** that plays when you're not available.
 
+**Q: Do I need to enter my billing information again? How can I do it?**
+
+Yes - you will need to sign up on the new SmartHub billing system.
+
+1. You should have received a separate email that contains an Account Number. (The sender was **SmartHub**, and the subject line was, "LymeFiber Customers: Set Up Your New SmartHub Billing Account”)
+2. Go to [https://wcvt.smarthub.coop/Login.html#registration:](https://wcvt.smarthub.coop/Login.html#registration:)
+3. That page requests the account number, your last name, and your email address (twice)
+4. Once you submit that information, you’ll receive an email that links to a page requesting your billing information.
+
 **Q: I plan to be working at Wednesday morning between 10am and 11am. Should I anticipate service being out?**
 
 Yes - the transition will start at 10am on Wednesday, 16 December. Although we expect any individual customer’s outage to last less than 10 minutes, we may need the entire 10am to 11am hour for the necessary work.
