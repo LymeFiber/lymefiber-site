@@ -1,4 +1,7 @@
 enabled: true
 level: info
-message: Reminder - It's time to get set up with SmartHub! Please register for your new billing account & remember to update your AutoPay information, as your previous automatic payment settings will not carry over.  Our team is here to help! Call us at 603-795-0915.
-posted_at: 2026-12-28T14:43:00
+message: |-
+  Reminder - It's time to get set up with SmartHub! Please register for your new billing account & remember to update your AutoPay information, as your previous automatic payment settings will not carry over. Setup link: https://wcvt.smarthub.coop/Login.html#registration: 
+
+  Our team is here to help! Call us at 603-795-0915.
+posted_at: 2026-12-28T14:44:00
